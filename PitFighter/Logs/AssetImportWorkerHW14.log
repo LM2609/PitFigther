@@ -1,0 +1,654 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2" at "2026-12-20T13:55:56.7312789Z"
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 32693 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-20T13:55:56Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17472, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-lewis_yot2"
+[Licensing::IpcConnector] LicenseClient-lewis_yot2 channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3" at "2026-12-20T13:55:56.7644931Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33112, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              f18e754273b4408b9bb152cc54050a7e
+  Correlation Id:          3e375e6ed6e1c3325b751177455a2a03
+  External correlation Id: 4319575225737991644
+  Machine Id:              kFb6DNhPd+Z7KoeA7LsO8Hi1sAM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lewis_yot2-6000.5.3" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3-notifications" at "2026-12-20T13:55:56.7741746Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW14
+-projectPath
+D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
+-logFile
+Logs/AssetImportWorkerHW14.log
+-srvPort
+57235
+-parentPid
+12060
+-analyticsCloudUserId
+5774140028031
+-analyticsCloudProjectId
+669ccd15-0f46-462c-8eb4-f2749eefe148
+-analyticsLocalProjectId
+f6d5873f43a8a6046acd6de1b8d5fb4e
+-licensingIpc
+LicenseClient-lewis_yot2
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
+D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [9328]  Target information:
+
+Player connection [9328]  * "[IP] 172.27.250.115 [Port] 0 [Flags] 2 [Guid] 2869160167 [EditorId] 2869160167 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [9328]  * "[IP] 100.65.127.245 [Port] 0 [Flags] 2 [Guid] 2869160167 [EditorId] 2869160167 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [9328] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [9328] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.04 ms, found 5 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Downloads/Unity Games/FightPit/FightPit/PitFighter/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:          NVIDIA
+    VRAM:            12113 MB
+    App VRAM Budget: 11345 MB
+    Driver:          32.0.16.2147
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56820
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002112 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.389 seconds
+Domain Reload Profiling: 937ms
+	BeginReloadAssembly (158ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (287ms)
+		LoadAssemblies (153ms)
+		AnalyzeDomain (210ms)
+			TypeCache.Refresh (208ms)
+				TypeCache.ScanAssembly (194ms)
+	FinalizeReload (390ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (99ms)
+			ProcessInitializeOnLoadMethodAttributes (114ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5774140028031-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 3: URL rejected: Malformed input to a URL function
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.864 seconds
+Domain Reload Profiling: 1839ms
+	BeginReloadAssembly (211ms)
+		DisableScriptedObjects (6ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (75ms)
+	LoadAllAssembliesAndSetupDomain (662ms)
+		LoadAssemblies (366ms)
+		AnalyzeDomain (295ms)
+			TypeCache.Refresh (199ms)
+				TypeCache.ScanAssembly (181ms)
+			BuildScriptInfoCaches (84ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (865ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (98ms)
+			ProcessInitializeOnLoadAttributes (327ms)
+			ProcessInitializeOnLoadMethodAttributes (248ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 7158 unused Assets / (7.2 MB). Loaded Objects now: 8029.
+Memory consumption went from 347.7 MB to 340.6 MB.
+Total: 12.846900 ms (FindLiveObjects: 0.855600 ms CreateObjectMapping: 2.730200 ms MarkObjects: 5.815000 ms  DeleteObjects: 3.443800 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:01:49.0939892Z
+  Time since last request: 795260.39064140000846 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'afeabe1c34e8c6e4b14f6aed2c9086f3') in 0.633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58076fd168b2f43632cf10d7469eae63 DependenciesID=d2ebb30b95b9a3693348f86b5fe16f30 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:01:49.7739145Z
+  Time since last request: 0.0194904 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'e6153e61ea7360ef7490da66e5daa9f6') in 0.699 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e1fa3030dac58d95af9eaa4826772b4d DependenciesID=5eff2ceaa4361955ec8630423ee64023 StaticDependenciesID=ba93ed2eb582a65a087e6c048165d98d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1334
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:35.2681729Z
+  Time since last request: 44.7809305 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '922ee2091c7113170707beb7c8f17126') in 0.293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=b92786372bf2a1e79c216c5ee4e4b21f StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:36.1481428Z
+  Time since last request: 0.5658829 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'b26b4bb97256e594a07a927a45494fa1') in 0.505 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d610a896d6b20da26abe3dcf9a265c5 DependenciesID=168aa92fa62aecf01db8a9903144ec9a StaticDependenciesID=a9e437594acec8266ebaac5d97f2b1c2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:42.9866926Z
+  Time since last request: 6.3190695 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '4b5e2149e0ae1871a48efa998a0666f1') in 0.284 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=c9f35aee462a530441e313fafa223e55 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:43.8596086Z
+  Time since last request: 0.5679675 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '1ac9ba3514c688cb80529a19116921e3') in 0.481 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb1c5cf5f1ba399d68e998327520f64a DependenciesID=68e597cc6c2afca228c3d7e1198875f9 StaticDependenciesID=50a63a1ece053859e86a8c329649b0dc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:45.6390653Z
+  Time since last request: 1.2847794 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'ba2e9ee23f50316437ee1542f0d47448') in 0.290 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3dc2e3a00aa25f1a9e64891dd0bc203 DependenciesID=eb2b1f656a7215988e01d098b2d3d309 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:46.5237103Z
+  Time since last request: 0.5739015 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '44e2e47fc179ee3831f5ec5e55d862bf') in 0.468 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9ca96a163297e5f8b5f240e0fb0c54b DependenciesID=81d1a87e588018ed128debec7c850662 StaticDependenciesID=6caeea358ce6b85bc28c3df1e0730b62 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:58.3226233Z
+  Time since last request: 11.3171716 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '964ce1438ebb83af0885437694e2c838') in 0.290 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=681023d24095db3db434dbdb6c8cafce StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:02:59.2542665Z
+  Time since last request: 0.6204579 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '5e7bfca89d8bd39d8814698de23a4e1d') in 0.508 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba219e8ba4af11db2bedfbe3f31b8f80 DependenciesID=93a9598fa316246a576ed599f7f36a1c StaticDependenciesID=201332d0c7769f7710306cd0b3b1285c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:14.0277367Z
+  Time since last request: 14.2515807 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '6e74c083dcf5237cc9973241c347c037') in 0.293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=e92f61fc2d7c5b0f6eb3859741d05c55 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:14.9022521Z
+  Time since last request: 0.558172 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '47e8f88b44f7fdc4888fe084cea8b9b0') in 0.496 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4179f6f6f293e51674420604731e5f4 DependenciesID=a7047896c82f45a9518898db114f3a62 StaticDependenciesID=37b13de2f2f3b516d5053ff334122df8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:18.1633064Z
+  Time since last request: 2.7512233 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '3df5e84b2e26da4c5721e1936c30c580') in 0.293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=d0987321aaf1f60a76945581e4440c1d StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:19.0441603Z
+  Time since last request: 0.566859 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '5c19e75537c9cd94679342b4e8f16cf0') in 0.496 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ad6828a1c06a05eed7e8ee92c5e53f3 DependenciesID=f4379cf843c5fb894f032d3a0a028ada StaticDependenciesID=31faa97b98a21c4f8d21443152476e57 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:22.2642966Z
+  Time since last request: 2.7093452 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'dc30c07c4300467e897f5f59fa78d0a5') in 0.288 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=9547f708f2d6b6b605b4396f8d24fa75 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:44.5491831Z
+  Time since last request: 21.9755571 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '4d88f456a3cf3511fd914fd51b84192a') in 0.293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=9c5362c5b96e61165a486e11a42792a0 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:45.4174835Z
+  Time since last request: 0.5540865 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '76df76303a410fb74401e7e672adf12d') in 0.509 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca3a5efe43a0d0e6d80e172fc205b2ef DependenciesID=7878a462e7f29daffc1d72054b3c3d0c StaticDependenciesID=656a412234e41a737bac6d153befed8c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:53.5737707Z
+  Time since last request: 7.6339991 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '5ee3ea199c59950b6d6fcc3df451b7d9') in 0.284 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=59411d360a0d78c9729dc6f2e5857ffd StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:03:54.440005Z
+  Time since last request: 0.560835 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '41b2550cbf00d6b1105bace7adf829dd') in 0.493 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7bfe8bbd7dda0d1cf90b4b1e0a071ae5 DependenciesID=65d0c567667e3c3f30c0f20fa645af85 StaticDependenciesID=03037286b3cdd905040633b5193bf0c9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8133.
+Memory consumption went from 355.0 MB to 352.4 MB.
+Total: 10.322200 ms (FindLiveObjects: 0.477300 ms CreateObjectMapping: 1.006700 ms MarkObjects: 8.287200 ms  DeleteObjects: 0.550100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:08:32.9209394Z
+  Time since last request: 277.96962710000003 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '3f459bdb0e9151322e05c54da25e310c') in 0.294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=f157a17998957b00a26935236916c703 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:08:33.6685925Z
+  Time since last request: 0.4329851 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '43f387917030b316deb690cc0b1a6b1a') in 0.508 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c16ec4e8d2a97d05ae1a1b471f4533d DependenciesID=a86c8bf502ee428008ac2c93066348e8 StaticDependenciesID=3be4dd704e1e86074bd2acfba0eeaece 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:09:46.1009223Z
+  Time since last request: 71.9088491 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '9b8c22f6f3d35426a1ca29b0c3184825') in 0.293 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=33a2760445dbdece359ae6ec8417d19c StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:09:46.577859Z
+  Time since last request: 0.1624421 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'fda0c0e2406e741aa53c99362315ffb1') in 0.501 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b596784a86dd49519d2629d563b9336f DependenciesID=30c863f573c6a92603841bb9a9eed3de StaticDependenciesID=37c2b3d5aca4137ec78fce8c1db91548 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:10:22.755988Z
+  Time since last request: 35.662143 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '3c9d06ab0147836e906530480c35813e') in 0.306 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=be04abaeeb41b4e004d93ba7426137df StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8133.
+Memory consumption went from 355.0 MB to 352.4 MB.
+Total: 10.401000 ms (FindLiveObjects: 0.478200 ms CreateObjectMapping: 1.019900 ms MarkObjects: 8.343100 ms  DeleteObjects: 0.559000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:11:45.9863847Z
+  Time since last request: 82.8990469 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '690db57c223d207bd30bbe08123ae2dd') in 0.296 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=6ad818a7edcc8098b68daee95a68f365 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:11:46.4993292Z
+  Time since last request: 0.1925623 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '2ee10e4217ec5791bec57bdc93dd5548') in 0.511 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ea5aeec14589dcd8c172654bf57be08 DependenciesID=c625f137d0346af24030b97227863bc8 StaticDependenciesID=52d5763cd74a3276fdb1fd9361b58811 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:16.3131298Z
+  Time since last request: 29.2871897 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '7235fa94b97057da5bcaf21824b4974f') in 0.305 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=b6896cd62e52e749bcd1af3313d7a380 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:16.6402766Z
+  Time since last request: 0.000031 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'e7db52d4cc0aae43af08f27181bdfe8c') in 0.514 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7aaeafd61a830df6c42f720fedfa16c1 DependenciesID=9d1668c40956fc1df43187c5798f2ec6 StaticDependenciesID=34db721caf3a03efd1ee21b43d38327a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:26.3152728Z
+  Time since last request: 9.1454406 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'b600b1487f2cb1c7cbb848657784393b') in 0.302 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=89a121224ddccc50b8061b461c4590d7 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:26.8502842Z
+  Time since last request: 0.2111934 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'a20535c28930bcbfd1fc8b68dc47613b') in 0.500 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8323ba363df434a3ecdcc8eb1b320cb2 DependenciesID=ad5310f50256f485d13aafc9d765218e StaticDependenciesID=5f8ad127d28ad61fc64162c3fd97026b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:44.4632741Z
+  Time since last request: 17.0986641 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '00867634905e77a2cf503b43d77fd49a') in 0.306 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=b2adb5a097db537d8a2383f8e9301881 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:44.8666012Z
+  Time since last request: 0.0760547 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '2b7a2f4082b1a24348be670a80a43f70') in 0.503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=016cc1353da7d88d3936c4fd397ca97f DependenciesID=0417b1b53a25164852f1185b59ea1e90 StaticDependenciesID=6458c3d246be83426873e694beec5168 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:12:57.4696475Z
+  Time since last request: 12.0838687 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '49c07c8a51ec85a6ed6f2fc03182539f') in 0.284 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=5da9d4734625ff78270eec06a3470390 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:13:58.3595333Z
+  Time since last request: 60.5834275 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '85e928fd182c59a0e02a816ee8913cff') in 0.302 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=4d4ff2a82b04085c8ac3a4c6851d23d2 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:13:58.684179Z
+  Time since last request: 0.0000378 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'af92568c0a7a51b71d90c00f7bf50c51') in 0.497 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=433559d9aa7cf9eaf919761b65f16553 DependenciesID=214704d183a08ce919652581143bd77b StaticDependenciesID=e16dccd8988e3ae2652e6b60278d2c55 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:13.1628936Z
+  Time since last request: 13.9670592 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '757d91584c7678306bb6fa1ca921050b') in 0.294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4061d98e30e32f817e45cab066100fa DependenciesID=94ea2cad8f6d984c3be949737f685f01 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:13.6971201Z
+  Time since last request: 0.2178891 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '4c6e86f9caafb03c9a3fa0ef18c3357c') in 0.493 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2dfbeaf30414ad9f6702d09d736d4dc4 DependenciesID=2276b87cb8b4ae6e962a1923fd89ed05 StaticDependenciesID=d232cda3072fc678b52be010dcc50291 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:33.2219123Z
+  Time since last request: 19.0170241 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '445a2fd659b4dc0c1c562109bf673f8f') in 0.290 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3f7b7ea81ebaa6b22a4ea7d152f70841 DependenciesID=eb3a9bca6ffb09bbf95a9aee9dc72c7c StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:33.7535722Z
+  Time since last request: 0.2195074 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: 'fb8af8b18ab2eba85e9f60585341dfdf') in 0.500 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=843d379c988d67b7e9bcc718d944f81e DependenciesID=c81baa7308e0cf0a16d3beb7a77c8f09 StaticDependenciesID=62e06ffdf366cf58cb78ca7877e3f88a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:40.0200269Z
+  Time since last request: 5.7521671 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'd0015acc07e5e06bf9255fe6e89d5929') in 0.303 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce568dc105f22e7879d33a836df8cb58 DependenciesID=82e426196935cfa123a0e0b39a8a3f0e StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:40.3884248Z
+  Time since last request: 0.0438629 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '66c7fb10cb18b78b467385fac434a070') in 0.508 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35522a771915b69aa8f2e7c9240d4c5c DependenciesID=cf882e48914a8cd4dae76eb57d0b91e5 StaticDependenciesID=b362059bf63e4ad5105fe3e36d8e47a1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:47.9469907Z
+  Time since last request: 7.0365805 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: 'ce2dbf8c6885a93482818b8550087d37') in 0.286 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2374c442cf377b94ddc9d9de28066856 DependenciesID=be71346ccc21be3719f5efa5209eb85c StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:14:48.4904992Z
+  Time since last request: 0.2329775 seconds.
+  importAddress: GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0bb3b2acba8c0143819c0dc471093b2 - Path: Assets/Sprites/MainLevBuild.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0bb3b2acba8c0143819c0dc471093b2' -> (Import Result ID: '4ec3ac77ce176251f1bf97f9b99d7251') in 0.512 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c8e6d94464600de1d01517cd5572621a DependenciesID=5a229493ceba12775a0a944613e6cc74 StaticDependenciesID=9e270041b655e950f5cd831c799afa98 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1298
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:15:15.9784792Z
+  Time since last request: 26.9610775 seconds.
+  importAddress: GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 453ef153da7c17e43bf89250cb18cd0f - Path: Assets/Sprites/TileMap_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 453ef153da7c17e43bf89250cb18cd0f' -> (Import Result ID: '90958d98a1380f8a05be58058aee394a') in 0.292 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2374c442cf377b94ddc9d9de28066856 DependenciesID=50cb50a4f750b138c66b35ad1cf6e522 StaticDependenciesID=c4792a5f8b9e938585c07b5262b0dcaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2603
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8133.
+Memory consumption went from 355.0 MB to 352.4 MB.
+Total: 10.246900 ms (FindLiveObjects: 0.489700 ms CreateObjectMapping: 0.701300 ms MarkObjects: 8.485000 ms  DeleteObjects: 0.569700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T14:23:52.0606238Z
+  Time since last request: 515.75995490000003 seconds.
+  importAddress: GUID: 2da558974aaa3b440b593122b57b082b - Path: Assets/Sprites/Animation/Player_Run.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2da558974aaa3b440b593122b57b082b - Path: Assets/Sprites/Animation/Player_Run.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2da558974aaa3b440b593122b57b082b' -> (Import Result ID: '4121a79fbf11d7b845568e11f9bb8705') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e756fb7fa91e58dd8973a4e5a90abd8 DependenciesID=ee494ac489de5995daa1e4350343e56c StaticDependenciesID=0ab0532c7a0dec2fa21787ae7d2e912e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

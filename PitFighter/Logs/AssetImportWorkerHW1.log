@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2" at "2026-12-20T07:21:32.8839943Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2" at "2026-12-20T11:39:10.3635641Z"
 OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 32693 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-20T07:21:32Z
+Date: 2026-12-20T11:39:10Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17472, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Error: HandshakeResponse reported an error:
@@ -13,18 +13,18 @@ Date: 2026-12-20T07:21:32Z
 	ResponseStatus: Unsupported protocol version '1.18.1'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-lewis_yot2"
 [Licensing::IpcConnector] LicenseClient-lewis_yot2 channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3" at "2026-12-20T07:21:32.9105898Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 34784, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3" at "2026-12-20T11:39:10.393339Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33112, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              275e3351bf0d4b93ad1f3ca83087d793
-  Correlation Id:          5b1df20044af1ea1a630b2380fa1a103
-  External correlation Id: 8252219904224356811
+  Session Id:              625655bf2aaa43afa6ff9b453e59589f
+  Correlation Id:          3e375e6ed6e1c3325b751177455a2a03
+  External correlation Id: 3166118240574090809
   Machine Id:              kFb6DNhPd+Z7KoeA7LsO8Hi1sAM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lewis_yot2-6000.5.3" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3-notifications" at "2026-12-20T07:21:32.917704Z"
-[Licensing::Module] Licensing Background thread has ended after 0.03s
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3-notifications" at "2026-12-20T11:39:10.4031743Z"
+[Licensing::Module] Licensing Background thread has ended after 0.04s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Unity.exe
@@ -38,9 +38,9 @@ D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-64442
+57235
 -parentPid
-40916
+12060
 -analyticsCloudUserId
 5774140028031
 -analyticsCloudProjectId
@@ -97,14 +97,14 @@ D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [39732]  Target information:
+Player connection [36972]  Target information:
 
-Player connection [39732]  * "[IP] 172.27.250.115 [Port] 0 [Flags] 2 [Guid] 2960415434 [EditorId] 2960415434 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [36972]  * "[IP] 172.27.250.115 [Port] 0 [Flags] 2 [Guid] 4216897225 [EditorId] 4216897225 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [39732]  * "[IP] 100.65.127.245 [Port] 0 [Flags] 2 [Guid] 2960415434 [EditorId] 2960415434 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [36972]  * "[IP] 100.65.127.245 [Port] 0 [Flags] 2 [Guid] 4216897225 [EditorId] 4216897225 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [39732] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [39732] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [36972] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [36972] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -116,7 +116,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.97 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.20 ms, found 5 plugins.
 Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path D:/Downloads/Unity Games/FightPit/FightPit/PitFighter/Assets
@@ -135,12 +135,12 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56416
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56068
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002165 seconds.
+Registered in 0.002092 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -148,22 +148,22 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.348 seconds
-Domain Reload Profiling: 808ms
-	BeginReloadAssembly (122ms)
+- Finished resetting the current domain, in  0.362 seconds
+Domain Reload Profiling: 845ms
+	BeginReloadAssembly (131ms)
 	RebuildCommonClasses (5ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (63ms)
-	LoadAllAssembliesAndSetupDomain (253ms)
-		LoadAssemblies (118ms)
-		AnalyzeDomain (182ms)
-			TypeCache.Refresh (181ms)
-				TypeCache.ScanAssembly (168ms)
-	FinalizeReload (350ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (67ms)
+	LoadAllAssembliesAndSetupDomain (262ms)
+		LoadAssemblies (126ms)
+		AnalyzeDomain (187ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (173ms)
+	FinalizeReload (364ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (86ms)
-			ProcessInitializeOnLoadAttributes (89ms)
-			ProcessInitializeOnLoadMethodAttributes (99ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (97ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -185,169 +185,43 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.763 seconds
-Domain Reload Profiling: 1596ms
-	BeginReloadAssembly (176ms)
-		DisableScriptedObjects (5ms)
-		CreateAndSetChildDomain (29ms)
+- Finished resetting the current domain, in  0.808 seconds
+Domain Reload Profiling: 1696ms
+	BeginReloadAssembly (193ms)
+		DisableScriptedObjects (6ms)
+		CreateAndSetChildDomain (32ms)
 	RebuildCommonClasses (8ms)
 	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (60ms)
-	LoadAllAssembliesAndSetupDomain (573ms)
-		LoadAssemblies (315ms)
-		AnalyzeDomain (246ms)
-			TypeCache.Refresh (165ms)
-				TypeCache.ScanAssembly (151ms)
-			BuildScriptInfoCaches (70ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (607ms)
+		LoadAssemblies (351ms)
+		AnalyzeDomain (256ms)
+			TypeCache.Refresh (173ms)
+				TypeCache.ScanAssembly (158ms)
+			BuildScriptInfoCaches (72ms)
 			ResolveRequiredComponents (8ms)
-	FinalizeReload (763ms)
+	FinalizeReload (809ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (84ms)
-			ProcessInitializeOnLoadAttributes (298ms)
-			ProcessInitializeOnLoadMethodAttributes (221ms)
-			AfterProcessingInitializeOnLoad (7ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (318ms)
+			ProcessInitializeOnLoadMethodAttributes (230ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
 Curl error 3: URL rejected: Malformed input to a URL function
-Unloading 7157 unused Assets / (5.5 MB). Loaded Objects now: 8028.
-Memory consumption went from 347.6 MB to 342.1 MB.
-Total: 10.257300 ms (FindLiveObjects: 0.769700 ms CreateObjectMapping: 2.362100 ms MarkObjects: 4.799500 ms  DeleteObjects: 2.323700 ms)
+Unloading 7157 unused Assets / (5.6 MB). Loaded Objects now: 8028.
+Memory consumption went from 347.6 MB to 342.0 MB.
+Total: 11.233000 ms (FindLiveObjects: 0.799700 ms CreateObjectMapping: 2.736300 ms MarkObjects: 5.242800 ms  DeleteObjects: 2.452200 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8028.
-Memory consumption went from 339.3 MB to 336.7 MB.
-Total: 7.415400 ms (FindLiveObjects: 0.463800 ms CreateObjectMapping: 0.851800 ms MarkObjects: 5.539300 ms  DeleteObjects: 0.559500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T08:46:23.4950977Z
-  Time since last request: 776335.47738779999781 seconds.
-  importAddress: GUID: 201d46521a6ca3042b936e82d0fa768e - Path: Assets/Sprites/_Idle.png - Importer: PreviewImporter
-Importing 'GUID: 201d46521a6ca3042b936e82d0fa768e - Path: Assets/Sprites/_Idle.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 201d46521a6ca3042b936e82d0fa768e' -> (Import Result ID: '2d02946ee2fbcd14fc78fd3a23648ea0') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97d2b15e3e22465b86eb7fad2ab9abba DependenciesID=6d6f008623c434b350b0e8488de8f67b StaticDependenciesID=7195df247c87ee197247b834a342d467 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8037.
-Memory consumption went from 341.7 MB to 339.1 MB.
-Total: 9.037500 ms (FindLiveObjects: 0.478100 ms CreateObjectMapping: 1.104900 ms MarkObjects: 6.897000 ms  DeleteObjects: 0.556400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T09:17:09.1105964Z
-  Time since last request: 1845.50678399999993 seconds.
-  importAddress: GUID: 7f4366ee8d62cdc4daf268e4caae4da4 - Path: Assets/Sprites/Animation/Player_Idle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7f4366ee8d62cdc4daf268e4caae4da4 - Path: Assets/Sprites/Animation/Player_Idle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7f4366ee8d62cdc4daf268e4caae4da4' -> (Import Result ID: 'c78ba16c73c3b6ae91d6436ff1a0eb5a') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b3a6e3c0b6a78602ccf88bfccd2d0c1 DependenciesID=acd5fee71576fea876492de202e4340b StaticDependenciesID=f561d0d97c675f2e0511969a17549b43 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8037.
-Memory consumption went from 345.0 MB to 342.4 MB.
-Total: 9.816300 ms (FindLiveObjects: 0.484600 ms CreateObjectMapping: 1.092400 ms MarkObjects: 7.636300 ms  DeleteObjects: 0.601900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8037.
-Memory consumption went from 346.9 MB to 344.2 MB.
-Total: 7.972600 ms (FindLiveObjects: 0.478100 ms CreateObjectMapping: 0.698900 ms MarkObjects: 6.174100 ms  DeleteObjects: 0.620700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T09:30:00.4454746Z
-  Time since last request: 771.2546893 seconds.
-  importAddress: GUID: a8519051a6b22bb4486c7979d6899aab - Path: Assets/Sprites/_Fall.png - Importer: PreviewImporter
-Importing 'GUID: a8519051a6b22bb4486c7979d6899aab - Path: Assets/Sprites/_Fall.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: a8519051a6b22bb4486c7979d6899aab' -> (Import Result ID: '601170e6e3ec4e04adc9df39b42fa98d') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a76dea52cc4c27c7570491f31e145a30 DependenciesID=d8613a51722b60140022bea8f99924f0 StaticDependenciesID=95bce47d3fd6181f308438fa15675fee 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8040.
-Memory consumption went from 343.2 MB to 340.6 MB.
-Total: 8.318900 ms (FindLiveObjects: 0.499000 ms CreateObjectMapping: 0.891500 ms MarkObjects: 6.358000 ms  DeleteObjects: 0.569000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T09:46:22.1963077Z
-  Time since last request: 981.72366620000003 seconds.
-  importAddress: GUID: 201d46521a6ca3042b936e82d0fa768e - Path: Assets/Sprites/_Idle.png - Importer: PreviewImporter
-Importing 'GUID: 201d46521a6ca3042b936e82d0fa768e - Path: Assets/Sprites/_Idle.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 201d46521a6ca3042b936e82d0fa768e' -> (Import Result ID: '1d47fc5ac1cb19231a4450b78771c50b') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97d2b15e3e22465b86eb7fad2ab9abba DependenciesID=ade83022aa11e56bf2ee50dfecace228 StaticDependenciesID=c5fe1d2ef8b1b24cee76856eb80669d1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8040.
-Memory consumption went from 343.3 MB to 340.7 MB.
-Total: 8.420800 ms (FindLiveObjects: 0.506400 ms CreateObjectMapping: 1.062600 ms MarkObjects: 6.249600 ms  DeleteObjects: 0.601200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T09:55:17.4494749Z
-  Time since last request: 535.21205889999999 seconds.
-  importAddress: GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap.prefab - Importer: PreviewImporter
-Importing 'GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 2304356fb32be9e4d8f6d7d50404bd94' -> (Import Result ID: 'a89eae8ebede3596f92fed42977f5288') in 0.612 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90416993a211ba34808b5604077e0418 DependenciesID=94f4abe3e9c609207edd4c89729890c4 StaticDependenciesID=6f6c6c7ab1c9f71bbe3ca5014f711819 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2373
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T09:55:25.206669Z
-  Time since last request: 7.1213531 seconds.
-  importAddress: GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap.prefab - Importer: PreviewImporter
-Importing 'GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 2304356fb32be9e4d8f6d7d50404bd94' -> (Import Result ID: '5946d01557ddfd29f44f10bcbc705879') in 0.273 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=384abb675c1dc84948bed69fbd3e8cae DependenciesID=fa46afd58b189ccfd7435b751ccbc366 StaticDependenciesID=6f6c6c7ab1c9f71bbe3ca5014f711819 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2373
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8139.
-Memory consumption went from 354.6 MB to 352.0 MB.
-Total: 8.546700 ms (FindLiveObjects: 0.503400 ms CreateObjectMapping: 0.689700 ms MarkObjects: 6.824600 ms  DeleteObjects: 0.528200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-20T10:00:02.8114771Z
-  Time since last request: 277.30916089999999 seconds.
-  importAddress: GUID: 45f59132e4b7527438327ac640a601f5 - Path: Assets/Sprites/_Run.png - Importer: PreviewImporter
-Importing 'GUID: 45f59132e4b7527438327ac640a601f5 - Path: Assets/Sprites/_Run.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 45f59132e4b7527438327ac640a601f5' -> (Import Result ID: '6359b3b90d7ce5f4a891c42083f74860') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eaa25257d2caa5294a10e8a208216f8a DependenciesID=4718b2868ad82f15f17ce4b3cd042033 StaticDependenciesID=f456152a621612da10921cdd2f281e38 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 2.32 ms, found 5 plugins.
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7140 unused Assets / (6.6 MB). Loaded Objects now: 8153.
-Memory consumption went from 360.0 MB to 353.4 MB.
-Total: 16.361800 ms (FindLiveObjects: 0.953300 ms CreateObjectMapping: 2.157500 ms MarkObjects: 9.109900 ms  DeleteObjects: 4.138800 ms)
+Unloading 7140 unused Assets / (5.8 MB). Loaded Objects now: 8028.
+Memory consumption went from 344.6 MB to 338.8 MB.
+Total: 13.620800 ms (FindLiveObjects: 0.899000 ms CreateObjectMapping: 3.085200 ms MarkObjects: 6.775100 ms  DeleteObjects: 2.860500 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
@@ -364,94 +238,601 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.875 seconds
-Domain Reload Profiling: 1972ms
-	BeginReloadAssembly (308ms)
-		DisableScriptedObjects (29ms)
-		CreateAndSetChildDomain (86ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (75ms)
-	LoadAllAssembliesAndSetupDomain (686ms)
-		LoadAssemblies (400ms)
-		AnalyzeDomain (269ms)
-			TypeCache.Refresh (14ms)
-			BuildScriptInfoCaches (241ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (876ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (109ms)
-			ProcessInitializeOnLoadAttributes (338ms)
-			ProcessInitializeOnLoadMethodAttributes (144ms)
-			AfterProcessingInitializeOnLoad (10ms)
-		AwakeInstancesAfterBackupRestoration (23ms)
-Refreshing native plugins compatible for Editor in 2.12 ms, found 5 plugins.
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7155 unused Assets / (5.8 MB). Loaded Objects now: 8084.
-Memory consumption went from 354.0 MB to 348.1 MB.
-Total: 13.721400 ms (FindLiveObjects: 0.936700 ms CreateObjectMapping: 3.384200 ms MarkObjects: 6.056700 ms  DeleteObjects: 3.342700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7140 unused Assets / (5.3 MB). Loaded Objects now: 8084.
-Memory consumption went from 355.8 MB to 350.4 MB.
-Total: 14.181500 ms (FindLiveObjects: 0.905000 ms CreateObjectMapping: 2.522100 ms MarkObjects: 7.322600 ms  DeleteObjects: 3.430100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.821 seconds
-Domain Reload Profiling: 1826ms
-	BeginReloadAssembly (267ms)
-		DisableScriptedObjects (13ms)
-		CreateAndSetChildDomain (61ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (73ms)
-	LoadAllAssembliesAndSetupDomain (636ms)
-		LoadAssemblies (370ms)
-		AnalyzeDomain (252ms)
+- Finished resetting the current domain, in  0.773 seconds
+Domain Reload Profiling: 1703ms
+	BeginReloadAssembly (254ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (587ms)
+		LoadAssemblies (363ms)
+		AnalyzeDomain (221ms)
 			TypeCache.Refresh (10ms)
-			BuildScriptInfoCaches (230ms)
+			BuildScriptInfoCaches (200ms)
 			ResolveRequiredComponents (9ms)
-	FinalizeReload (822ms)
+	FinalizeReload (774ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (100ms)
-			ProcessInitializeOnLoadAttributes (331ms)
-			ProcessInitializeOnLoadMethodAttributes (141ms)
-			AfterProcessingInitializeOnLoad (11ms)
-		AwakeInstancesAfterBackupRestoration (22ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (304ms)
+			ProcessInitializeOnLoadMethodAttributes (132ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7155 unused Assets / (5.6 MB). Loaded Objects now: 8087.
-Memory consumption went from 357.8 MB to 352.2 MB.
-Total: 11.599900 ms (FindLiveObjects: 0.815200 ms CreateObjectMapping: 2.666900 ms MarkObjects: 5.388900 ms  DeleteObjects: 2.727900 ms)
+Unloading 7155 unused Assets / (5.3 MB). Loaded Objects now: 8032.
+Memory consumption went from 339.5 MB to 334.2 MB.
+Total: 10.781800 ms (FindLiveObjects: 0.810400 ms CreateObjectMapping: 2.000900 ms MarkObjects: 5.106700 ms  DeleteObjects: 2.862600 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8087.
-Memory consumption went from 354.6 MB to 352.0 MB.
-Total: 7.407000 ms (FindLiveObjects: 0.478000 ms CreateObjectMapping: 0.756800 ms MarkObjects: 5.632300 ms  DeleteObjects: 0.538900 ms)
+Unloading 22 unused Assets / (2.6 MB). Loaded Objects now: 8032.
+Memory consumption went from 336.3 MB to 333.7 MB.
+Total: 7.696700 ms (FindLiveObjects: 0.456100 ms CreateObjectMapping: 0.719500 ms MarkObjects: 5.762700 ms  DeleteObjects: 0.757300 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Editor is closing down
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:22:51.0000035Z
+  Time since last request: 789322.55446120002307 seconds.
+  importAddress: GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap_Castle_Main.prefab - Importer: PreviewImporter
+Importing 'GUID: 2304356fb32be9e4d8f6d7d50404bd94 - Path: Assets/Sprites/TileMap_Castle_Main.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2304356fb32be9e4d8f6d7d50404bd94' -> (Import Result ID: 'dec7053cdeb5363c13eaa143a8d0508e') in 0.616 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90416993a211ba34808b5604077e0418 DependenciesID=856dadadc9d920c57b4a835f6f62b86c StaticDependenciesID=88494fd5ecd845055e19bcceb54b9bbc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2373
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.7157433Z
+  Time since last request: 14.0765985 seconds.
+  importAddress: GUID: 8283e1c1798eab14699f7d3361704403 - Path: Assets/Sprites/Tiles/MainLevBuild_1.asset - Importer: PreviewImporter
+Importing 'GUID: 8283e1c1798eab14699f7d3361704403 - Path: Assets/Sprites/Tiles/MainLevBuild_1.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8283e1c1798eab14699f7d3361704403' -> (Import Result ID: '2fd6abe80806e6694e485e3b7c829ea4') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae9cab1b93d33e51acb6c569fea59108 DependenciesID=975e8a351a590338e90a599cffc9cf34 StaticDependenciesID=699e57a9a6ec98a97db21ec9d326d300 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.7599325Z
+  Time since last request: 0.0003731 seconds.
+  importAddress: GUID: 87ae110792da14542be8e08ed499bc17 - Path: Assets/Sprites/Tiles/MainLevBuild_33.asset - Importer: PreviewImporter
+Importing 'GUID: 87ae110792da14542be8e08ed499bc17 - Path: Assets/Sprites/Tiles/MainLevBuild_33.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 87ae110792da14542be8e08ed499bc17' -> (Import Result ID: 'afc01df85634088d2c20737ae8fe74e6') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abe77fabc004cc4bfe47b6b53b6ab51b DependenciesID=a57c1efc67d93604aeba7d7ec1b42847 StaticDependenciesID=5544cc5eef6ab37fb6ce1fe6c7e06fa5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.8001121Z
+  Time since last request: 0.0000837 seconds.
+  importAddress: GUID: f970be8161af7bb40bc2cd76b0543428 - Path: Assets/Sprites/Tiles/MainLevBuild_30.asset - Importer: PreviewImporter
+Importing 'GUID: f970be8161af7bb40bc2cd76b0543428 - Path: Assets/Sprites/Tiles/MainLevBuild_30.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f970be8161af7bb40bc2cd76b0543428' -> (Import Result ID: '23d860edef885f2c025d71c459ef1b72') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2a03a6b167ab8c7a07f2c3c6d53de4f DependenciesID=61174d019f2075d0263d713e0bca7abd StaticDependenciesID=5e5860edcd3b02d5ee328fb2286ad6f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.8249894Z
+  Time since last request: 0.0001142 seconds.
+  importAddress: GUID: 21d4fa9009539ac41adea5ebb72666c8 - Path: Assets/Sprites/Tiles/MainLevBuild_25.asset - Importer: PreviewImporter
+Importing 'GUID: 21d4fa9009539ac41adea5ebb72666c8 - Path: Assets/Sprites/Tiles/MainLevBuild_25.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 21d4fa9009539ac41adea5ebb72666c8' -> (Import Result ID: 'ded3c1b6e6920f2819d9d01399855bc5') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5761b75927df01f6b102e9eb4e323b5c DependenciesID=602389384da5f9f0a3000de09e13044d StaticDependenciesID=cf63f599ce2f559c67db4534ca872d18 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.8671071Z
+  Time since last request: 0.0001067 seconds.
+  importAddress: GUID: 5d708a078a078bd49b42a8a026d99d6b - Path: Assets/Sprites/Tiles/MainLevBuild_36.asset - Importer: PreviewImporter
+Importing 'GUID: 5d708a078a078bd49b42a8a026d99d6b - Path: Assets/Sprites/Tiles/MainLevBuild_36.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5d708a078a078bd49b42a8a026d99d6b' -> (Import Result ID: '2e0c0738387c393bd6691c39fe07e1db') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ed83be62ac742f40e2755a6488231d2 DependenciesID=13205f4866ba809f5a0ece56b3312385 StaticDependenciesID=d27190d3bf92478185cfea6e2648cd00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.9067375Z
+  Time since last request: 0.0001761 seconds.
+  importAddress: GUID: c061d0b078db2694eb91f73926412e31 - Path: Assets/Sprites/Tiles/MainLevBuild_43.asset - Importer: PreviewImporter
+Importing 'GUID: c061d0b078db2694eb91f73926412e31 - Path: Assets/Sprites/Tiles/MainLevBuild_43.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c061d0b078db2694eb91f73926412e31' -> (Import Result ID: '0a07f04572ec78f4fc382605841f262c') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd2faf334bf166a08bdeb7df75479239 DependenciesID=ce8d372453a71068a4c486301c02ec29 StaticDependenciesID=763a16a6d2f684ec9c18f34f986d93ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.9413082Z
+  Time since last request: 0.0001844 seconds.
+  importAddress: GUID: 08c05333b468ecc449cc90672cb1a6e8 - Path: Assets/Sprites/Tiles/MainLevBuild_20.asset - Importer: PreviewImporter
+Importing 'GUID: 08c05333b468ecc449cc90672cb1a6e8 - Path: Assets/Sprites/Tiles/MainLevBuild_20.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 08c05333b468ecc449cc90672cb1a6e8' -> (Import Result ID: '27228a338d0716e0949733f4f8de9b6a') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=547cd865024219140632f76cfe69c61d DependenciesID=559e29d5ddcd9b2880cd4526737b516e StaticDependenciesID=cc266a536d8f609e988aa97a5e03960f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.9635486Z
+  Time since last request: 0.0000815 seconds.
+  importAddress: GUID: e1eb7442787d8eb45a8c1b9f34877957 - Path: Assets/Sprites/Tiles/MainLevBuild_15.asset - Importer: PreviewImporter
+Importing 'GUID: e1eb7442787d8eb45a8c1b9f34877957 - Path: Assets/Sprites/Tiles/MainLevBuild_15.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e1eb7442787d8eb45a8c1b9f34877957' -> (Import Result ID: '4366ca52464bd423d8db0be363cafe89') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7b76a0d982a13cc226317819e98d2ec2 DependenciesID=e49c7d7ef82cca20e03d26906ad44b2b StaticDependenciesID=bb38390507aafdde2a2bfaf8b6039d7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:05.9831561Z
+  Time since last request: 0.0002357 seconds.
+  importAddress: GUID: d89cc30b5160c6c43a8bd62f2f2d1c82 - Path: Assets/Sprites/Tiles/MainLevBuild_38.asset - Importer: PreviewImporter
+Importing 'GUID: d89cc30b5160c6c43a8bd62f2f2d1c82 - Path: Assets/Sprites/Tiles/MainLevBuild_38.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d89cc30b5160c6c43a8bd62f2f2d1c82' -> (Import Result ID: '9a48e1a321ac8fc89ae8f7209bee6677') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3442e8b7278349421d85a681a2dec95a DependenciesID=146aee94bbe6e241ffb30c4899be4619 StaticDependenciesID=cebc4e06f159bbd71d753567386c5f56 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.0030192Z
+  Time since last request: 0.0003104 seconds.
+  importAddress: GUID: c6c5f68efad578b4a85978372e1c2518 - Path: Assets/Sprites/Tiles/MainLevBuild_14.asset - Importer: PreviewImporter
+Importing 'GUID: c6c5f68efad578b4a85978372e1c2518 - Path: Assets/Sprites/Tiles/MainLevBuild_14.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c6c5f68efad578b4a85978372e1c2518' -> (Import Result ID: '4021c29af5d3d7bfb30a9202b6faafb7') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6337ba1253329197316629697cce9836 DependenciesID=a228aefc0aec4188dd5b8ae55c99a8d9 StaticDependenciesID=35d20866ae9570b48903b412f6fe6fa5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.0221649Z
+  Time since last request: 0.0001666 seconds.
+  importAddress: GUID: 9adfa8522b7959545bc51bf939ee0a6c - Path: Assets/Sprites/Tiles/MainLevBuild_37.asset - Importer: PreviewImporter
+Importing 'GUID: 9adfa8522b7959545bc51bf939ee0a6c - Path: Assets/Sprites/Tiles/MainLevBuild_37.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9adfa8522b7959545bc51bf939ee0a6c' -> (Import Result ID: 'a4e84ade44ebbdacb596412385462da5') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04f6dcd3a1e65fd693b6e81555d78566 DependenciesID=db6ebe261ea3864bdc6eb062c02d54b9 StaticDependenciesID=17733f7c77a2a32fc3674237e029cc0d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.0413795Z
+  Time since last request: 0.0000988 seconds.
+  importAddress: GUID: 7865b4d4e23e6a9449a0e4e8cd9d3b42 - Path: Assets/Sprites/Tiles/MainLevBuild_2.asset - Importer: PreviewImporter
+Importing 'GUID: 7865b4d4e23e6a9449a0e4e8cd9d3b42 - Path: Assets/Sprites/Tiles/MainLevBuild_2.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7865b4d4e23e6a9449a0e4e8cd9d3b42' -> (Import Result ID: 'c4dd0681b2c0b0af4f3c2c9ea3a249fb') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d21994d3eee9f1bc2988a713a8f99b55 DependenciesID=3559618b811ecb646deb9fb1d81b51aa StaticDependenciesID=7757aa7c446ef5eb0ea7a3ddc4e858c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.06207Z
+  Time since last request: 0.000237 seconds.
+  importAddress: GUID: 7ee4893bb107f924198ef5cf6fba41b0 - Path: Assets/Sprites/Tiles/MainLevBuild_17.asset - Importer: PreviewImporter
+Importing 'GUID: 7ee4893bb107f924198ef5cf6fba41b0 - Path: Assets/Sprites/Tiles/MainLevBuild_17.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7ee4893bb107f924198ef5cf6fba41b0' -> (Import Result ID: 'f0b26a7eb2f067cc38c060725b38ad71') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5257e8dffda3c82961260ddd6022faa9 DependenciesID=70fa7a3dd728e3a0c09d6ef7d87856aa StaticDependenciesID=205a4ec1cacb4f4281a1e173506fe91d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.0842331Z
+  Time since last request: 0.0000402 seconds.
+  importAddress: GUID: 5bd751e572d03cb408d0c836b8374e74 - Path: Assets/Sprites/Tiles/MainLevBuild_31.asset - Importer: PreviewImporter
+Importing 'GUID: 5bd751e572d03cb408d0c836b8374e74 - Path: Assets/Sprites/Tiles/MainLevBuild_31.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5bd751e572d03cb408d0c836b8374e74' -> (Import Result ID: 'c07b1b6ccd7d03a9bad03aad650a2592') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f24efa5020e64662c781cdf8e0c0eca DependenciesID=9c87963dd73411c75747e24e0631b209 StaticDependenciesID=53cb232c5044d852c358e5cc9d741198 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.1033551Z
+  Time since last request: 0.0002227 seconds.
+  importAddress: GUID: ba04ef6950227b44fa2d738a938f6e41 - Path: Assets/Sprites/Tiles/MainLevBuild_13.asset - Importer: PreviewImporter
+Importing 'GUID: ba04ef6950227b44fa2d738a938f6e41 - Path: Assets/Sprites/Tiles/MainLevBuild_13.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ba04ef6950227b44fa2d738a938f6e41' -> (Import Result ID: '42dd3a88d046dadffe4b5114966528ef') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37366a05b617397a0d41715d9fee7782 DependenciesID=45e7d5c53417d88fc083723caa6870b5 StaticDependenciesID=859e93402625490007ef0245a0f3c0a1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.1248648Z
+  Time since last request: 0.0001637 seconds.
+  importAddress: GUID: 2fc8356610c8fd140a1661a6ff7cd36e - Path: Assets/Sprites/Tiles/MainLevBuild_26.asset - Importer: PreviewImporter
+Importing 'GUID: 2fc8356610c8fd140a1661a6ff7cd36e - Path: Assets/Sprites/Tiles/MainLevBuild_26.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2fc8356610c8fd140a1661a6ff7cd36e' -> (Import Result ID: '313d8c5525b8b430a59ac01a2e8bc1b7') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3e8843bdb2c3754dd83139f8d20b2b7 DependenciesID=1e5b99472f0eb121bee05300b22d4465 StaticDependenciesID=7c00114bd79f05d41da6a9e853ee1a20 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.1432949Z
+  Time since last request: 0.0001997 seconds.
+  importAddress: GUID: eecd4cf6775314f4e9df2b1135a9eab3 - Path: Assets/Sprites/Tiles/MainLevBuild_42.asset - Importer: PreviewImporter
+Importing 'GUID: eecd4cf6775314f4e9df2b1135a9eab3 - Path: Assets/Sprites/Tiles/MainLevBuild_42.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: eecd4cf6775314f4e9df2b1135a9eab3' -> (Import Result ID: '422a24d448d92e7ef2afcf59f39dbd75') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=385ab5b22de505f464f4e936c9c83a91 DependenciesID=430ee5def153b07fd354754c4df0401c StaticDependenciesID=6f57ddeec75a0cbb2bae55b82e6458fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.1642915Z
+  Time since last request: 0.0003956 seconds.
+  importAddress: GUID: 4537f3ba2b6aef94b8125e2ccf5c5664 - Path: Assets/Sprites/Tiles/MainLevBuild_19.asset - Importer: PreviewImporter
+Importing 'GUID: 4537f3ba2b6aef94b8125e2ccf5c5664 - Path: Assets/Sprites/Tiles/MainLevBuild_19.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4537f3ba2b6aef94b8125e2ccf5c5664' -> (Import Result ID: 'e152bcef5333c6127414ab012b168f80') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b522458380e592bae87e83cc0ab28f9 DependenciesID=aca3aea428f0f77ef07f936cb0cf7876 StaticDependenciesID=55d79b1622549fe4534c89c7b10d9394 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.1874042Z
+  Time since last request: 0.0001173 seconds.
+  importAddress: GUID: 786ee56dde57f764394a29025bcfe097 - Path: Assets/Sprites/Tiles/MainLevBuild_18.asset - Importer: PreviewImporter
+Importing 'GUID: 786ee56dde57f764394a29025bcfe097 - Path: Assets/Sprites/Tiles/MainLevBuild_18.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 786ee56dde57f764394a29025bcfe097' -> (Import Result ID: '83714b9257deca0e31b40a3697a33fce') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=300a10772bdb4a187049a87214080466 DependenciesID=8b4f3e12e23529f8e569a5fd48efcad6 StaticDependenciesID=8fb23a0ab54d770b212035c465127745 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.2087035Z
+  Time since last request: 0.0000184 seconds.
+  importAddress: GUID: 3da1ca6186dd829418ca06c9d86fbbcc - Path: Assets/Sprites/Tiles/MainLevBuild_29.asset - Importer: PreviewImporter
+Importing 'GUID: 3da1ca6186dd829418ca06c9d86fbbcc - Path: Assets/Sprites/Tiles/MainLevBuild_29.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3da1ca6186dd829418ca06c9d86fbbcc' -> (Import Result ID: '1627845938cb66284db334ce5ba14886') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2f062ccc3c9242c0bc056539be8e069 DependenciesID=ef8b7609fd9a854b235e04b10dad1cdc StaticDependenciesID=60e00f80e546ee43e51ad58e1984a3b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.2265911Z
+  Time since last request: 0.0000975 seconds.
+  importAddress: GUID: 273919775b0b4d64899b2d62021d3444 - Path: Assets/Sprites/Tiles/MainLevBuild_44.asset - Importer: PreviewImporter
+Importing 'GUID: 273919775b0b4d64899b2d62021d3444 - Path: Assets/Sprites/Tiles/MainLevBuild_44.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 273919775b0b4d64899b2d62021d3444' -> (Import Result ID: 'acd48e112eb88e9f2720707daf8d457e') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afdf68836ed3a8a05ecb6f08005c850f DependenciesID=c79049a7af45108643867a0fa48d4d3b StaticDependenciesID=19f1d70237061a9d080b93bf437c8126 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.2462563Z
+  Time since last request: 0.0002172 seconds.
+  importAddress: GUID: 9db4d36b9fa037b46b08dd748aaab39b - Path: Assets/Sprites/Tiles/MainLevBuild_3.asset - Importer: PreviewImporter
+Importing 'GUID: 9db4d36b9fa037b46b08dd748aaab39b - Path: Assets/Sprites/Tiles/MainLevBuild_3.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9db4d36b9fa037b46b08dd748aaab39b' -> (Import Result ID: '5fb95f3a1cd704be3b68c77a205ab6e4') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27391a701d4f8bf7484b8567f06fad61 DependenciesID=b6bf113506e58cf55938b41f3056b08b StaticDependenciesID=afebc38b610b8eb6cd9b75e13314402e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.2685151Z
+  Time since last request: 0.0005371 seconds.
+  importAddress: GUID: 9ad2a217d54455b4d85cac266b0c1228 - Path: Assets/Sprites/Tiles/MainLevBuild_39.asset - Importer: PreviewImporter
+Importing 'GUID: 9ad2a217d54455b4d85cac266b0c1228 - Path: Assets/Sprites/Tiles/MainLevBuild_39.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9ad2a217d54455b4d85cac266b0c1228' -> (Import Result ID: 'af4fbbd313431436d5877fc676954638') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f5ea2092b838b894abb4121a8055b72 DependenciesID=048d573527063fa474d520365894c8c5 StaticDependenciesID=340783b8c7256f0cdfcc6b79f230525d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.2872934Z
+  Time since last request: 0.0001929 seconds.
+  importAddress: GUID: 9c5e0e603f60afd4298442db877cf8aa - Path: Assets/Sprites/Tiles/MainLevBuild_40.asset - Importer: PreviewImporter
+Importing 'GUID: 9c5e0e603f60afd4298442db877cf8aa - Path: Assets/Sprites/Tiles/MainLevBuild_40.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9c5e0e603f60afd4298442db877cf8aa' -> (Import Result ID: '16cfb3d315a9e46c2130834b13d7cd2f') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=568e8550cb2488bb78f63e589798cd5f DependenciesID=66407e7a87780457cffaf38d185187df StaticDependenciesID=d0ae865ced6ee86cef550080d280c5d9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.4635062Z
+  Time since last request: 0.1520762 seconds.
+  importAddress: GUID: 8a3cf59f9c634cb47bf4cbd90be9fed2 - Path: Assets/Sprites/Tiles/MainLevBuild_47.asset - Importer: PreviewImporter
+Importing 'GUID: 8a3cf59f9c634cb47bf4cbd90be9fed2 - Path: Assets/Sprites/Tiles/MainLevBuild_47.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8a3cf59f9c634cb47bf4cbd90be9fed2' -> (Import Result ID: 'c28ad27ebc779b74c303d304184deef4') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f501406e1aa0e32897bda7f2e1fa6298 DependenciesID=5dc237ecc2a68cf8483f2e7a54ad9a0c StaticDependenciesID=2643a3fde65d630be1059406e7ff982b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.4868872Z
+  Time since last request: 0.0003458 seconds.
+  importAddress: GUID: 80717b522280e89419fa845ce72a88a2 - Path: Assets/Sprites/Tiles/MainLevBuild_52.asset - Importer: PreviewImporter
+Importing 'GUID: 80717b522280e89419fa845ce72a88a2 - Path: Assets/Sprites/Tiles/MainLevBuild_52.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 80717b522280e89419fa845ce72a88a2' -> (Import Result ID: 'b66d0c27be93e962489d1d6abe768c8b') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aedabec3eb1298e0a16cc26aaa059330 DependenciesID=e17035baff054bcd4a3de6a7bcea4efe StaticDependenciesID=9fc2d802888651f26a1df620da697250 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.5079453Z
+  Time since last request: 0.0001945 seconds.
+  importAddress: GUID: 57fa360aa67b1644bb1749cab39dee3c - Path: Assets/Sprites/Tiles/MainLevBuild_64.asset - Importer: PreviewImporter
+Importing 'GUID: 57fa360aa67b1644bb1749cab39dee3c - Path: Assets/Sprites/Tiles/MainLevBuild_64.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 57fa360aa67b1644bb1749cab39dee3c' -> (Import Result ID: '6a25c0830b7771293a0d5baae229ba3e') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c94d3a4300c4410c98808a054d23319 DependenciesID=951f366c237e59a016c87cd467c8bf8e StaticDependenciesID=f94aca947bb9bfcf21c43bd4335a221c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.5314099Z
+  Time since last request: 0.0003111 seconds.
+  importAddress: GUID: b48a06179ff27f141aa9336093b1b3a3 - Path: Assets/Sprites/Tiles/MainLevBuild_86.asset - Importer: PreviewImporter
+Importing 'GUID: b48a06179ff27f141aa9336093b1b3a3 - Path: Assets/Sprites/Tiles/MainLevBuild_86.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b48a06179ff27f141aa9336093b1b3a3' -> (Import Result ID: '6d3a511897eb45b1640817df72981e47') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=198f4a65e60a9a60858a314360172f67 DependenciesID=4a4b180315028e83d3c9833b1dc8473f StaticDependenciesID=071cc3564c4c2d1897718d78a6da73e4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.5556548Z
+  Time since last request: 0.0002798 seconds.
+  importAddress: GUID: a4876e5794a2a164bbedd4795a94deb3 - Path: Assets/Sprites/Tiles/MainLevBuild_68.asset - Importer: PreviewImporter
+Importing 'GUID: a4876e5794a2a164bbedd4795a94deb3 - Path: Assets/Sprites/Tiles/MainLevBuild_68.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a4876e5794a2a164bbedd4795a94deb3' -> (Import Result ID: 'd42a7190ff1e148a59e8a7426e220687') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4198d733ca633be0e97647406dcb20fc DependenciesID=4f9dfb4cfe8a75b7e142804dadf49fef StaticDependenciesID=77dcede13a21258483deb11690445996 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.5821978Z
+  Time since last request: 0.0003797 seconds.
+  importAddress: GUID: 8d893d97b1a31e041900ac6af5c47bed - Path: Assets/Sprites/Tiles/MainLevBuild_97.asset - Importer: PreviewImporter
+Importing 'GUID: 8d893d97b1a31e041900ac6af5c47bed - Path: Assets/Sprites/Tiles/MainLevBuild_97.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8d893d97b1a31e041900ac6af5c47bed' -> (Import Result ID: '139e9bc11d61a97148dd411025ff8bdf') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22a1c79ef70b093180bcdfb63722583f DependenciesID=5d277c9bf80430140ecc844b28be3769 StaticDependenciesID=74fa1d7fbb14f77230ccfdfe208f013f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.6092608Z
+  Time since last request: 0.0003391 seconds.
+  importAddress: GUID: 74cf40934dfa6b143afe66609cfd5406 - Path: Assets/Sprites/Tiles/MainLevBuild_116.asset - Importer: PreviewImporter
+Importing 'GUID: 74cf40934dfa6b143afe66609cfd5406 - Path: Assets/Sprites/Tiles/MainLevBuild_116.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 74cf40934dfa6b143afe66609cfd5406' -> (Import Result ID: '8c28c2485004a39f4e461cc2f4b48cd2') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7526709f1967f8b4ed166988cb1a423 DependenciesID=d923e780e1ff38d4e25e6b2260c17a59 StaticDependenciesID=e788576e6f10998ab10d44360f06a5ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.6382062Z
+  Time since last request: 0.0002946 seconds.
+  importAddress: GUID: 9d2b4d97debdff844aee306c73715846 - Path: Assets/Sprites/Tiles/MainLevBuild_56.asset - Importer: PreviewImporter
+Importing 'GUID: 9d2b4d97debdff844aee306c73715846 - Path: Assets/Sprites/Tiles/MainLevBuild_56.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9d2b4d97debdff844aee306c73715846' -> (Import Result ID: '2a4b80930b931696016f6c68eb10b2e1') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fdefab54454f5172181c837214d6a37 DependenciesID=c0eaad4e6c13eda2d736107d2678b43e StaticDependenciesID=25c57ddeec4b41c43dbe2abcfb3a4e70 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.6625578Z
+  Time since last request: 0.0003075 seconds.
+  importAddress: GUID: ccc2ed29ad828c7438bd17db83e99650 - Path: Assets/Sprites/Tiles/MainLevBuild_96.asset - Importer: PreviewImporter
+Importing 'GUID: ccc2ed29ad828c7438bd17db83e99650 - Path: Assets/Sprites/Tiles/MainLevBuild_96.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ccc2ed29ad828c7438bd17db83e99650' -> (Import Result ID: 'fbe789c8b59e7a7c6a47e1e492587886') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d2f3f6ca04f8c150d54de7fdf9ae1ca DependenciesID=e3fa6ec93f6b706e6d56448f32da43e3 StaticDependenciesID=972e581c623f9f75cd471f1015dc63d4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.6925885Z
+  Time since last request: 0.0004912 seconds.
+  importAddress: GUID: 450ca76cc4350d640bbce9246f2cac16 - Path: Assets/Sprites/Tiles/MainLevBuild_95.asset - Importer: PreviewImporter
+Importing 'GUID: 450ca76cc4350d640bbce9246f2cac16 - Path: Assets/Sprites/Tiles/MainLevBuild_95.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 450ca76cc4350d640bbce9246f2cac16' -> (Import Result ID: '81ecefee57a6e631453dd8458e80f5f5') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c284a0da53156140324d0763e8a93ac8 DependenciesID=22c19390333a20384362f285c5c41913 StaticDependenciesID=e87d1376be9b403994988e3701cd6ea4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.7194434Z
+  Time since last request: 0.0000226 seconds.
+  importAddress: GUID: 992a2356815f9194cb0523341edbf030 - Path: Assets/Sprites/Tiles/MainLevBuild_89.asset - Importer: PreviewImporter
+Importing 'GUID: 992a2356815f9194cb0523341edbf030 - Path: Assets/Sprites/Tiles/MainLevBuild_89.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 992a2356815f9194cb0523341edbf030' -> (Import Result ID: '5b4d8bef22e9e69884b463422cb2fbd5') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2fe53f5d69141601e5583d86910bad8 DependenciesID=5716874e67d95ea479dd4fcc865c264a StaticDependenciesID=a4d597d1562ef6f2d07ff36a752e8496 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.7432072Z
+  Time since last request: 0.0001197 seconds.
+  importAddress: GUID: 5bfa3ae41bdf0f941b4e2e6e026ae400 - Path: Assets/Sprites/Tiles/MainLevBuild_82.asset - Importer: PreviewImporter
+Importing 'GUID: 5bfa3ae41bdf0f941b4e2e6e026ae400 - Path: Assets/Sprites/Tiles/MainLevBuild_82.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5bfa3ae41bdf0f941b4e2e6e026ae400' -> (Import Result ID: '92f589ab3014a0b1eb190849d3c006d4') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c877812d46f28d2772ec0e81a5846c7b DependenciesID=45872ae99b1246808854abe79dfb6bc2 StaticDependenciesID=0da2c2c83765831fe2f1d31390b97448 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.7748117Z
+  Time since last request: 0.0005171 seconds.
+  importAddress: GUID: 611a2bc6ec73f34478467cd1cb42aae9 - Path: Assets/Sprites/Tiles/MainLevBuild_65.asset - Importer: PreviewImporter
+Importing 'GUID: 611a2bc6ec73f34478467cd1cb42aae9 - Path: Assets/Sprites/Tiles/MainLevBuild_65.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 611a2bc6ec73f34478467cd1cb42aae9' -> (Import Result ID: 'e36c0ed7cc06781cca1b71b8dac77299') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b51ced7199eff2eb719f31add1eb670 DependenciesID=7768ecafa13c810b5eee9cbd30a4783e StaticDependenciesID=f9b46593c22ea70a482dc848d4bb28b5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.7969665Z
+  Time since last request: 0.0001254 seconds.
+  importAddress: GUID: 6395c712fa765034d8dfb3feed524b0c - Path: Assets/Sprites/Tiles/MainLevBuild_72.asset - Importer: PreviewImporter
+Importing 'GUID: 6395c712fa765034d8dfb3feed524b0c - Path: Assets/Sprites/Tiles/MainLevBuild_72.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6395c712fa765034d8dfb3feed524b0c' -> (Import Result ID: 'e4153de78376a149b200f1eabaa733d5') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=658bfb2207442869aa9f286cbb6936e9 DependenciesID=81a17dcebf5f64c3ca9db9371a648f77 StaticDependenciesID=9163b732224a722335dc6d6f8ce962c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.8261553Z
+  Time since last request: 0.0003639 seconds.
+  importAddress: GUID: 83662856f62ce3b499453cf167900d4b - Path: Assets/Sprites/Tiles/MainLevBuild_55.asset - Importer: PreviewImporter
+Importing 'GUID: 83662856f62ce3b499453cf167900d4b - Path: Assets/Sprites/Tiles/MainLevBuild_55.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83662856f62ce3b499453cf167900d4b' -> (Import Result ID: 'cff542cb728f9365b12b2f29b8b700d6') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57668f2c10149c9c14ce61116eac13a7 DependenciesID=78d062780f6fead7dd5cb4da8129dc5b StaticDependenciesID=d1f831d730aaa5c98e664510c82a9141 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.8545281Z
+  Time since last request: 0.0004295 seconds.
+  importAddress: GUID: a42ac673adfaa7142847eb3bbe706ed4 - Path: Assets/Sprites/Tiles/MainLevBuild_59.asset - Importer: PreviewImporter
+Importing 'GUID: a42ac673adfaa7142847eb3bbe706ed4 - Path: Assets/Sprites/Tiles/MainLevBuild_59.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a42ac673adfaa7142847eb3bbe706ed4' -> (Import Result ID: 'ef82f8195fbdf90c07459b7425ecfd7d') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7e4c22cb8ef88b79a367c78471dce27 DependenciesID=9fadce86ff892cc58eb4fc582d1ff15b StaticDependenciesID=a6e100a59bff522a7d293a9f908c222a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.8815685Z
+  Time since last request: 0.0000794 seconds.
+  importAddress: GUID: 86643933897e7fe49a96afd4c2b3ff50 - Path: Assets/Sprites/Tiles/MainLevBuild_84.asset - Importer: PreviewImporter
+Importing 'GUID: 86643933897e7fe49a96afd4c2b3ff50 - Path: Assets/Sprites/Tiles/MainLevBuild_84.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 86643933897e7fe49a96afd4c2b3ff50' -> (Import Result ID: 'f783738c7506df762b212d82e1ce9976') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c747442818764cc96b1142fd5b9a3f2 DependenciesID=6ddc8a56e491eecb294e2ff467ba011f StaticDependenciesID=71157392837bb59c5dc3fd328302ee96 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.907042Z
+  Time since last request: 0.0005916 seconds.
+  importAddress: GUID: 0b604065e4086b049b42a18f059afabc - Path: Assets/Sprites/Tiles/MainLevBuild_74.asset - Importer: PreviewImporter
+Importing 'GUID: 0b604065e4086b049b42a18f059afabc - Path: Assets/Sprites/Tiles/MainLevBuild_74.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0b604065e4086b049b42a18f059afabc' -> (Import Result ID: '1613f1e9405193db60e9cc49fd3a1537') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9bdfb04fd229312e4620d532a30b6e78 DependenciesID=8e14024c6e10c17d9339dbdb66212e00 StaticDependenciesID=3b66a2e80fcb7c55391069d105ec920a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.9259198Z
+  Time since last request: 0.0003 seconds.
+  importAddress: GUID: c1bd6ee7bf2c88f4f812c74c5a297f03 - Path: Assets/Sprites/Tiles/MainLevBuild_91.asset - Importer: PreviewImporter
+Importing 'GUID: c1bd6ee7bf2c88f4f812c74c5a297f03 - Path: Assets/Sprites/Tiles/MainLevBuild_91.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c1bd6ee7bf2c88f4f812c74c5a297f03' -> (Import Result ID: 'dfb36a5627ed016969cc9427741e6653') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1b062ea31ddac0f0017d85e71231b1a DependenciesID=c7512f8d3a9fb0632a2f6a77f2e497cf StaticDependenciesID=538002e164dca58a0bdc42b4c52e9a3b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.9444432Z
+  Time since last request: 0.0002122 seconds.
+  importAddress: GUID: e535fa9a72413954caa66755b63847a2 - Path: Assets/Sprites/Tiles/MainLevBuild_57.asset - Importer: PreviewImporter
+Importing 'GUID: e535fa9a72413954caa66755b63847a2 - Path: Assets/Sprites/Tiles/MainLevBuild_57.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e535fa9a72413954caa66755b63847a2' -> (Import Result ID: '2d6020974a67014428036a1306e0b0db') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9e8234f88e4347b102abda6e2b833ab DependenciesID=2b87af52026744a391f09f9fade020d8 StaticDependenciesID=d451b86c49d49fab5574f038305d2389 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.9659471Z
+  Time since last request: 0.0002751 seconds.
+  importAddress: GUID: 6fa4d61bb7be20048bba7ad37e6fc4cf - Path: Assets/Sprites/Tiles/MainLevBuild_76.asset - Importer: PreviewImporter
+Importing 'GUID: 6fa4d61bb7be20048bba7ad37e6fc4cf - Path: Assets/Sprites/Tiles/MainLevBuild_76.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6fa4d61bb7be20048bba7ad37e6fc4cf' -> (Import Result ID: 'f3b02141a16a9aaf9fc57efac60b0f14') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53c5288728220193de2db0d1d967e80f DependenciesID=15cb28434690eda23c67cbd20eaee6a0 StaticDependenciesID=1cf3792cbbd30dca13b4b320bc5dd981 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:06.9867722Z
+  Time since last request: 0.0005114 seconds.
+  importAddress: GUID: 0dd80eba3a0902742a4573f81850e031 - Path: Assets/Sprites/Tiles/MainLevBuild_106.asset - Importer: PreviewImporter
+Importing 'GUID: 0dd80eba3a0902742a4573f81850e031 - Path: Assets/Sprites/Tiles/MainLevBuild_106.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0dd80eba3a0902742a4573f81850e031' -> (Import Result ID: '1893d9b13e2df9818f3ed777d789facf') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cfccc67be3c8863ad336104f1309ec29 DependenciesID=7fc81b5213be384b2810ad60653fc2d4 StaticDependenciesID=3df5a7d3a13114cbc3c56d21b489f48d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.0071887Z
+  Time since last request: 0.0002808 seconds.
+  importAddress: GUID: 9f9ca1932aeb8ef418ccd4d3dd9f569e - Path: Assets/Sprites/Tiles/MainLevBuild_112.asset - Importer: PreviewImporter
+Importing 'GUID: 9f9ca1932aeb8ef418ccd4d3dd9f569e - Path: Assets/Sprites/Tiles/MainLevBuild_112.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9f9ca1932aeb8ef418ccd4d3dd9f569e' -> (Import Result ID: '5dee5c08a1870fae9934282e04ba4816') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=235a2435eeaa8417bdd7e481431e066b DependenciesID=7c255c870b1756ab221e0acc7bad54a0 StaticDependenciesID=8a4082649658a0211e5b18ff84d89683 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.0286431Z
+  Time since last request: 0.0004918 seconds.
+  importAddress: GUID: 790603997266b994fa79bc48d639dffa - Path: Assets/Sprites/Tiles/MainLevBuild_119.asset - Importer: PreviewImporter
+Importing 'GUID: 790603997266b994fa79bc48d639dffa - Path: Assets/Sprites/Tiles/MainLevBuild_119.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 790603997266b994fa79bc48d639dffa' -> (Import Result ID: '81ad692d7c049b111d7973390ae604cd') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc6f403c2ac1ad86b841cf5f46a53e5c DependenciesID=e1b33e2b0b4648532a4bc2a5d35df886 StaticDependenciesID=88be9e531e62248459c1266eb821f4dc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.0495632Z
+  Time since last request: 0.0002394 seconds.
+  importAddress: GUID: 5b254b78ac81b08498ecb2031760cc83 - Path: Assets/Sprites/Tiles/MainLevBuild_85.asset - Importer: PreviewImporter
+Importing 'GUID: 5b254b78ac81b08498ecb2031760cc83 - Path: Assets/Sprites/Tiles/MainLevBuild_85.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5b254b78ac81b08498ecb2031760cc83' -> (Import Result ID: '54ffdb1f9a81b894829dc0a270ec9d98') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a17993e04cff3c635feb415c2f0a72d DependenciesID=39fe460f2c84f80d66bf7f439af0ad1c StaticDependenciesID=0e35a76b34cdfc0b29bb1a154f6f6a11 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.0710675Z
+  Time since last request: 0.0005368 seconds.
+  importAddress: GUID: 9241c957ea8d22042bbedcbfb63e97e2 - Path: Assets/Sprites/Tiles/MainLevBuild_120.asset - Importer: PreviewImporter
+Importing 'GUID: 9241c957ea8d22042bbedcbfb63e97e2 - Path: Assets/Sprites/Tiles/MainLevBuild_120.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9241c957ea8d22042bbedcbfb63e97e2' -> (Import Result ID: 'dd0b802bd5d08107fdddac61c6d3578e') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acef5b6c46d4c2f8b038c3f548fbfb2a DependenciesID=806095e0df5da6b8bcb726d72e416dd4 StaticDependenciesID=57f3a5ffc720869f1fc6931e0c3c37b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.0909378Z
+  Time since last request: 0.0002199 seconds.
+  importAddress: GUID: 20b6b565ebf6461499e547af460154fb - Path: Assets/Sprites/Tiles/MainLevBuild_108.asset - Importer: PreviewImporter
+Importing 'GUID: 20b6b565ebf6461499e547af460154fb - Path: Assets/Sprites/Tiles/MainLevBuild_108.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 20b6b565ebf6461499e547af460154fb' -> (Import Result ID: '1aad3c5e6134fe26eefd67c212bde872') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd46a80820b08f4c2bea362fae336e3b DependenciesID=0f6e8834320b495e703099e4988f4f24 StaticDependenciesID=2278d7584b6a7c619a79506473139f88 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.1163383Z
+  Time since last request: 0.0002034 seconds.
+  importAddress: GUID: ccdc1d0b78b15ad4c92cfddb2ce6b289 - Path: Assets/Sprites/Tiles/MainLevBuild_61.asset - Importer: PreviewImporter
+Importing 'GUID: ccdc1d0b78b15ad4c92cfddb2ce6b289 - Path: Assets/Sprites/Tiles/MainLevBuild_61.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ccdc1d0b78b15ad4c92cfddb2ce6b289' -> (Import Result ID: 'c7dbfc4549a1dc5255dcae0a05426630') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a0087001785df08220d7e21306b61c9 DependenciesID=32f49303fb00a453079d078a6bbabe93 StaticDependenciesID=ec90aa86da8c0b9e3bb6ab1376f4ce7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.1402937Z
+  Time since last request: 0.0006367 seconds.
+  importAddress: GUID: d27ef42a55143be43b12827a02ec1647 - Path: Assets/Sprites/Tiles/MainLevBuild_104.asset - Importer: PreviewImporter
+Importing 'GUID: d27ef42a55143be43b12827a02ec1647 - Path: Assets/Sprites/Tiles/MainLevBuild_104.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d27ef42a55143be43b12827a02ec1647' -> (Import Result ID: '58fd1772fe4703b7b00eebffc75eb1db') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59d7a457e335844937dd6d30bc7ad720 DependenciesID=b91bff36f0f812d4c42f4b06e2205b45 StaticDependenciesID=57c1a47ba760baa1783a51848ae3c7ad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.1601757Z
+  Time since last request: 0.0001348 seconds.
+  importAddress: GUID: ab0deaa609cd711478ac2fd76e55f185 - Path: Assets/Sprites/Tiles/MainLevBuild_90.asset - Importer: PreviewImporter
+Importing 'GUID: ab0deaa609cd711478ac2fd76e55f185 - Path: Assets/Sprites/Tiles/MainLevBuild_90.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ab0deaa609cd711478ac2fd76e55f185' -> (Import Result ID: '83c0ffd9d30a0ad7439830da0e5945a6') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d2a66ed87bf5a6dad1c1081d3587381 DependenciesID=489bf2a16cdbc42af9cb149f49f81cf2 StaticDependenciesID=da6cd2bc8156759c98210d4528a32d3d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.1821609Z
+  Time since last request: 0.0003491 seconds.
+  importAddress: GUID: 91144c79fce73d542ae41ad4b8b44796 - Path: Assets/Sprites/Tiles/MainLevBuild_63.asset - Importer: PreviewImporter
+Importing 'GUID: 91144c79fce73d542ae41ad4b8b44796 - Path: Assets/Sprites/Tiles/MainLevBuild_63.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 91144c79fce73d542ae41ad4b8b44796' -> (Import Result ID: 'a42f1f4a0bd60c00821edb0073705ff5') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f64b644e2614df5a8b0dea8f27ab8bce DependenciesID=ba4557243eebfada16f7619fc9c001eb StaticDependenciesID=2fa02c24ba174f5ed733b87ffe6ff202 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.2035146Z
+  Time since last request: 0.0003044 seconds.
+  importAddress: GUID: d038b5e890cd0a34c96f38de722ea432 - Path: Assets/Sprites/Tiles/MainLevBuild_49.asset - Importer: PreviewImporter
+Importing 'GUID: d038b5e890cd0a34c96f38de722ea432 - Path: Assets/Sprites/Tiles/MainLevBuild_49.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d038b5e890cd0a34c96f38de722ea432' -> (Import Result ID: '756eff94e098b7dd8c51f4d02ee9d954') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3c51dd1d6dc8257baeba23691b77293 DependenciesID=17e58a8d6b3e170008d87c9ed0b8f09c StaticDependenciesID=b617d2ce98d3958bf0e6fcbc8aaad783 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.2250155Z
+  Time since last request: 0.0001066 seconds.
+  importAddress: GUID: c6ded13ac232fb44dbdea6cac2e99bd0 - Path: Assets/Sprites/Tiles/MainLevBuild_88.asset - Importer: PreviewImporter
+Importing 'GUID: c6ded13ac232fb44dbdea6cac2e99bd0 - Path: Assets/Sprites/Tiles/MainLevBuild_88.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c6ded13ac232fb44dbdea6cac2e99bd0' -> (Import Result ID: '95a51a204e728fc74d0eeacae4573b06') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3360bf36469919975fa5af4af05c681d DependenciesID=7064fd11015232105a1366963ff2af8c StaticDependenciesID=95475f4a5ae6f063ba9992dfa9dddce1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.2452708Z
+  Time since last request: 0.0004139 seconds.
+  importAddress: GUID: 69041f31ca539bd43862e64b0639f04c - Path: Assets/Sprites/Tiles/MainLevBuild_48.asset - Importer: PreviewImporter
+Importing 'GUID: 69041f31ca539bd43862e64b0639f04c - Path: Assets/Sprites/Tiles/MainLevBuild_48.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 69041f31ca539bd43862e64b0639f04c' -> (Import Result ID: '3d832ffa8e841aefb31a871700f9ab17') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c781fd2e20b60fab2bceb3abad9ba620 DependenciesID=03b4d20f1e661cb51fabd0af38ef2c1a StaticDependenciesID=718b6397258e5d8e2e4f920cf7d97e64 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.265937Z
+  Time since last request: 0.0004898 seconds.
+  importAddress: GUID: 12d9e704c4ef97e43b883351011fd1bc - Path: Assets/Sprites/Tiles/MainLevBuild_54.asset - Importer: PreviewImporter
+Importing 'GUID: 12d9e704c4ef97e43b883351011fd1bc - Path: Assets/Sprites/Tiles/MainLevBuild_54.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 12d9e704c4ef97e43b883351011fd1bc' -> (Import Result ID: '23006ef2c231e8d9e3eef82b1588c5f8') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=348c2f0faafd9bce0891316c153084b8 DependenciesID=b2330e9a78313649f62c5cca08a58957 StaticDependenciesID=34015c3505d4346d2225493daabb7772 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.2850176Z
+  Time since last request: 0.000139 seconds.
+  importAddress: GUID: 5db6240924235714887d3ff024a53a7b - Path: Assets/Sprites/Tiles/MainLevBuild_87.asset - Importer: PreviewImporter
+Importing 'GUID: 5db6240924235714887d3ff024a53a7b - Path: Assets/Sprites/Tiles/MainLevBuild_87.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5db6240924235714887d3ff024a53a7b' -> (Import Result ID: '3b2f88a86ae30ed170c51b0b60de74d6') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa7b067200e500809e15149cb9f0e174 DependenciesID=86e8d904220e43287013b16c293608f3 StaticDependenciesID=360ec8adf29487e9c3d20d0346570be1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-20T12:23:07.3057343Z
+  Time since last request: 0.0002872 seconds.
+  importAddress: GUID: ef8c8e6655a500e4c9e887ac229ec6ec - Path: Assets/Sprites/Tiles/MainLevBuild_60.asset - Importer: PreviewImporter
+Importing 'GUID: ef8c8e6655a500e4c9e887ac229ec6ec - Path: Assets/Sprites/Tiles/MainLevBuild_60.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ef8c8e6655a500e4c9e887ac229ec6ec' -> (Import Result ID: '61ffaab08bf12aeefe64b9ca5de594ca') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b856d996a92eab4ab8797d8f99435317 DependenciesID=4d0e72af5df06ffe712289c8951e9670 StaticDependenciesID=990cbb5a56145f8beadd958fe8464cd2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting
