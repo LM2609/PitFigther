@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Default Brush
   m_EditorClassIdentifier: Unity.2D.Tilemap.Editor::UnityEditor.Tilemaps.GridBrush
   m_Cells:
-  - m_Tile: {fileID: 11400000, guid: a42ac673adfaa7142847eb3bbe706ed4, type: 2}
+  - m_Tile: {fileID: 11400000, guid: 5c6d67f5264e51a449124b444599d6c7, type: 2}
     m_Matrix:
       e00: 1
       e01: 0

@@ -18,7 +18,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     public LayerMask groundLayer;
     public int extraJumpsValue = 1;
     public float wallSlideSpeed = 2f;
-    public float wallCheckDistance = 1.25f;
+    public float wallCheckDistance = 0.15f;
     public Vector2 wallJumpForce = new Vector2(10f, 14f);
     public float wallJumpDuration = 0.2f;
 
@@ -119,14 +119,14 @@ public class NewMonoBehaviourScript : MonoBehaviour
         {
             rb.linearVelocityY = jumpForce;
         }
+        else if (isWallSliding)
+        {
+            StartCoroutine(WallJump());
+        }
         else if (extraJumps > 0)
         {
             rb.linearVelocityY = jumpForce;
             extraJumps--;
-        }
-        else if (isWallSliding)
-        {
-            StartCoroutine(WallJump());
         }
     }
 
@@ -166,6 +166,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     private void SetAnimation()
     {
+        spriteRenderer.flipX = false;
         if (IsGrounded())
         {
             if (rb.linearVelocityX == 0)
@@ -179,7 +180,12 @@ public class NewMonoBehaviourScript : MonoBehaviour
         }
         else
         {
-            if (rb.linearVelocityY > 0)
+            if (isWallSliding)
+            {
+                spriteRenderer.flipX = true;
+                animator.Play("Player_WallSlide");
+            }
+            else if (rb.linearVelocityY > 0)
             {
                 animator.Play("Player_Jump");
             }
@@ -225,7 +231,6 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (isWallSliding)
         {
             rb.linearVelocityY = Mathf.Max(rb.linearVelocityY, -wallSlideSpeed);
-            trailRenderer.emitting = true;
         }
     }
 
