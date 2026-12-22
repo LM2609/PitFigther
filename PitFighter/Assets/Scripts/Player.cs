@@ -27,6 +27,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private Animator animator;
     private SpriteRenderer spriteRenderer;
     private TrailRenderer trailRenderer;
+    private PlayerAttack playerAttack;
     private int extraJumps;
     private bool isWallSliding;
     private bool isWallJumping;
@@ -44,6 +45,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         trailRenderer = GetComponent<TrailRenderer>();
         defaultGravityScale = rb.gravityScale;
+        playerAttack = GetComponent<PlayerAttack>();
     }
 
     void Update()
@@ -96,6 +98,11 @@ public class NewMonoBehaviourScript : MonoBehaviour
         if (moveInput != 0)
         {
             facingDirection = (int)moveInput;
+        }
+
+        if (playerAttack.IsAttacking)
+        {
+            moveInput = 0f;
         }
 
         if (kb.spaceKey.wasPressedThisFrame)
@@ -167,7 +174,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private void SetAnimation()
     {
         spriteRenderer.flipX = false;
-        if (IsGrounded())
+        if (IsGrounded() && !isDashing && !playerAttack.IsAttacking)
         {
             if (rb.linearVelocityX == 0)
             {
@@ -177,6 +184,14 @@ public class NewMonoBehaviourScript : MonoBehaviour
             {
                 animator.Play("Player_Run");
             }
+        }
+        else if (isDashing && !playerAttack.IsAttacking)
+        {
+            animator.Play("Player_Dash");
+        }
+        else if (playerAttack.IsAttacking)
+        {
+            animator.Play("Player_Attack");
         }
         else
         {
