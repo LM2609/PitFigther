@@ -1417,7 +1417,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1303146609}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1950,7 +1950,7 @@ GameObject:
   - component: {fileID: 1786925755}
   - component: {fileID: 1786925753}
   - component: {fileID: 1786925754}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -2287,12 +2287,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec427afc749b8be4c8e9e68c496ff6e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
+  counter: 0
   damage: 1
   attackOffset: {x: 1, y: 0}
   attackRange: 0.8
   enemyLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
   hitDelay: 0.1
   attackDuration: 0.4
   cooldown: 0.2
@@ -2450,9 +2451,9 @@ GameObject:
   - component: {fileID: 2017879940}
   - component: {fileID: 2017879939}
   - component: {fileID: 2017879944}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Enemy
-  m_TagString: Enemy
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2594,7 +2595,7 @@ Transform:
   m_GameObject: {fileID: 2017879938}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.39, y: -2.85, z: -1}
+  m_LocalPosition: {x: 0.453, y: -2.905, z: -2}
   m_LocalScale: {x: 0.3, y: 0.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2611,7 +2612,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 14a8e0aa706eff340ab393ba677223ca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   health: 3
 --- !u!1 &2053624767
 GameObject:
@@ -7128,6 +7129,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 08c05333b468ecc449cc90672cb1a6e8, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: cad51739608953f4cabff5d574176edf, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 21
@@ -7273,6 +7277,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 180414048, guid: d0bb3b2acba8c0143819c0dc471093b2, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -1699235489, guid: d0bb3b2acba8c0143819c0dc471093b2, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 302

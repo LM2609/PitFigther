@@ -5,16 +5,15 @@ TagManager:
   serializedVersion: 3
   tags:
   - Damage
-  - Enemy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Enemy
   - Water
   - UI
   - Ground
-  - 
+  - Player
   - 
   - 
   - 

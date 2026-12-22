@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerAttack : MonoBehaviour
 {
+    public int counter = 0;
     public int damage = 1;
     public Vector2 attackOffset = new Vector2(0.8f, 0.0f);
     public float attackRange = 0.6f;
@@ -48,7 +49,8 @@ public class PlayerAttack : MonoBehaviour
 
         foreach (Collider2D hit in hits)
         {
-            EnemyHealth enemy = hit.GetComponent<EnemyHealth>();
+            EnemyHealth enemy = hit.GetComponentInParent<EnemyHealth>();
+
             if (enemy != null)
             {
                 enemy.TakeDamage(damage);
