@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 32693 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2" at "2026-12-22T16:55:30.0556279Z"
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2" at "2026-12-22T14:56:37.5345407Z"
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-22T14:56:37Z
+Date: 2026-12-22T16:55:30Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 17472, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Error: HandshakeResponse reported an error:
@@ -14,7 +14,7 @@ Date: 2026-12-22T14:56:37Z
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-lewis_yot2"
 [Licensing::IpcConnector] LicenseClient-lewis_yot2 channel disconnected successfully.
 [Licensing::IpcConnector] Channel LicenseClient-lewis_yot2-6000.5.3 doesn't exist
-[Licensing::Module] Successfully launched the LicensingClient (PId: 33700)
+[Licensing::Module] Successfully launched the LicensingClient (PId: 12152)
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Unity.exe
@@ -29,7 +29,7 @@ LicenseClient-lewis_yot2
 -hubSessionId
 60e248ad-ce5b-4da5-8a56-c0ff329cf17d
 -accessToken
-3r5Xqz8HP33YAXRSp5jFaCfvAAW5TC-JeX582Hh2cJ8005f
+LCOMoodPaYlA2y0dTPZ8IBlXeFDo87fKylUk0j2IZhk005f
 Successfully changed project path to: D:\Downloads\Unity Games\FightPit\FightPit\PitFighter
 D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -68,33 +68,33 @@ D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [29784]  Target information:
+Player connection [4124]  Target information:
 
-Player connection [29784]  * "[IP] 172.27.250.115 [Port] 55504 [Flags] 2 [Guid] 2653871730 [EditorId] 2653871730 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [4124]  * "[IP] 172.27.250.115 [Port] 55504 [Flags] 2 [Guid] 3988482631 [EditorId] 3988482631 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [29784]  * "[IP] 100.65.127.245 [Port] 55504 [Flags] 2 [Guid] 2653871730 [EditorId] 2653871730 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [4124]  * "[IP] 100.65.127.245 [Port] 55504 [Flags] 2 [Guid] 3988482631 [EditorId] 3988482631 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-T3I6JLA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [29784] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [29784] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [4124] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [4124] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3" at "2026-12-22T14:56:37.8081993Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33700, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3" at "2026-12-22T16:55:30.3289751Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12152, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
-[Package Manager] Connected to IPC stream "Upm-16152" after 0.3 seconds.
+[Package Manager] Connected to IPC stream "Upm-38388" after 0.3 seconds.
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.1+9fbee8e
-  Session Id:              4a87288ce40445a7a676b6d548f2a972
-  Correlation Id:          b84dbc3f6293277c118f7631252fa236
-  External correlation Id: 5694138276008342305
+  Session Id:              04ad19d8458a4d8087c22824e59a4417
+  Correlation Id:          85b569b8a7c3bbc7fe68b5c84250865f
+  External correlation Id: 3695979410948902323
   Machine Id:              kFb6DNhPd+Z7KoeA7LsO8Hi1sAM=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lewis_yot2-6000.5.3" (connect: 0.25s, validation: 0.21s, handshake: 0.01s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3-notifications" at "2026-12-22T14:56:38.0214219Z"
-[Licensing::Module] Connected to LicensingClient (PId: 33700, launch time: 0.00, total connection time: 0.46s)
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lewis_yot2-6000.5.3" (connect: 0.25s, validation: 0.20s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lewis_yot2-6000.5.3-notifications" at "2026-12-22T16:55:30.5414736Z"
+[Licensing::Module] Connected to LicensingClient (PId: 12152, launch time: 0.00, total connection time: 0.46s)
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token 3r5Xqz8HP3...
+[Licensing::Module] Successfully updated the access token LCOMoodPaY...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 5774140028031-UnityPersXXXX
@@ -104,7 +104,7 @@ Input System module state changed to: Initialized.
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] Licensing Background thread has ended after 0.53s
-[Licensing::Module] Licensing is initialized (took 0.10s).
+[Licensing::Module] Licensing is initialized (took 0.09s).
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 [Physics::Module] Selected backend.
@@ -141,34 +141,34 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56152
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56388
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001951 seconds.
+Registered in 0.002129 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.383 seconds
-Domain Reload Profiling: 866ms
-	BeginReloadAssembly (134ms)
-		CreateAndSetChildDomain (5ms)
+- Finished resetting the current domain, in  0.389 seconds
+Domain Reload Profiling: 893ms
+	BeginReloadAssembly (146ms)
+		CreateAndSetChildDomain (19ms)
 	RebuildCommonClasses (5ms)
 	RebuildNativeTypeToScriptingClass (15ms)
 	initialDomainReloadingComplete (69ms)
-	LoadAllAssembliesAndSetupDomain (258ms)
-		LoadAssemblies (125ms)
-		AnalyzeDomain (183ms)
-			TypeCache.Refresh (182ms)
-				TypeCache.ScanAssembly (169ms)
-	FinalizeReload (386ms)
+	LoadAllAssembliesAndSetupDomain (266ms)
+		LoadAssemblies (123ms)
+		AnalyzeDomain (191ms)
+			TypeCache.Refresh (190ms)
+				TypeCache.ScanAssembly (176ms)
+	FinalizeReload (391ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (88ms)
-			ProcessInitializeOnLoadAttributes (93ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (95ms)
 			ProcessInitializeOnLoadMethodAttributes (128ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
@@ -243,7 +243,7 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.mathematics@1.4.0 (location: D:\Downloads\Unity Games\FightPit\FightPit\PitFighter\Library\PackageCache\com.unity.mathematics@981956d94fb6)
     com.unity.collections@6.5.0 (location: D:\Downloads\Unity Games\FightPit\FightPit\PitFighter\Library\PackageCache\com.unity.collections@a43cabe808ca)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.02 seconds
+[Package Manager] Done registering packages in 0.03 seconds
 info: Microsoft.Hosting.Lifetime[14]
       Now listening on: http://localhost:80
 info: Microsoft.Hosting.Lifetime[0]
@@ -259,7 +259,7 @@ info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 25.3975ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 26.6796ms
 Starting: C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: D:/Downloads/Unity Games/FightPit/FightPit/PitFighter
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
@@ -277,98 +277,99 @@ info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
 info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
       Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 279.5392ms
-ExitCode: 0 Duration: 0s472ms
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 179.2649ms
+ExitCode: 0 Duration: 0s372ms
+[ 595/1100  0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
 [ 856/1100  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.44 seconds), 1 items updated, 1100 evaluated
-AssetDatabase: script compilation time: 0.848281s
+*** Tundra build success (0.34 seconds), 2 items updated, 1100 evaluated
+AssetDatabase: script compilation time: 0.756108s
 Begin MonoManager ReloadAssembly
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  3.249 seconds
-Domain Reload Profiling: 4286ms
-	BeginReloadAssembly (359ms)
+- Finished resetting the current domain, in  3.079 seconds
+Domain Reload Profiling: 4084ms
+	BeginReloadAssembly (326ms)
 		DisableScriptedObjects (21ms)
-		CreateAndSetChildDomain (182ms)
+		CreateAndSetChildDomain (153ms)
 	RebuildCommonClasses (8ms)
 	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (59ms)
+	initialDomainReloadingComplete (61ms)
 	LoadAllAssembliesAndSetupDomain (594ms)
-		LoadAssemblies (334ms)
-		AnalyzeDomain (247ms)
+		LoadAssemblies (330ms)
+		AnalyzeDomain (248ms)
 			TypeCache.Refresh (165ms)
-				TypeCache.ScanAssembly (153ms)
+				TypeCache.ScanAssembly (154ms)
 			BuildScriptInfoCaches (73ms)
 			ResolveRequiredComponents (8ms)
-	FinalizeReload (3250ms)
+	FinalizeReload (3080ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (96ms)
-			ProcessInitializeOnLoadAttributes (2566ms)
-			ProcessInitializeOnLoadMethodAttributes (377ms)
-			AfterProcessingInitializeOnLoad (9ms)
-		AwakeInstancesAfterBackupRestoration (23ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (2480ms)
+			ProcessInitializeOnLoadMethodAttributes (302ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
 Starting new worker id: 0 with log in D:/Downloads/Unity Games/FightPit/FightPit/PitFighter/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=5842ad25e92284e489940f3e015f3f09): Total: 6.035 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=c42d86dc5dd04dd42af3ab3c9a205682): Total: 5.733 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=3949 ms
-		Asset DB Callback time: managed=33 ms, native=25 ms
-		Scripting: domain reloads=1, domain reload time=1095 ms, compile time=868 ms, other=62 ms
-		Project Asset Count: scripts=1556, non-scripts=4815
+		Asset DB Process Time: managed=0 ms, native=3777 ms
+		Asset DB Callback time: managed=33 ms, native=29 ms
+		Scripting: domain reloads=1, domain reload time=1066 ms, compile time=758 ms, other=67 ms
+		Project Asset Count: scripts=1556, non-scripts=4820
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 27.058ms
-	ApplyChangesToAssetFolders: 0.712ms
-	Scan: 246.340ms
-	Collect global state as custom dependencies: 3.861ms
-	CategorizeScriptCompilationAssets: 53.563ms
-	ProcessAssetsWithTransientArtifactChanges: 85.873ms
-	CategorizeAssets: 71.564ms
-	CompileScripts: 867.672ms
-	ImportOutOfDateAssets: 3348.059ms (3269.856ms without children)
-		UnloadImportedAssets: 0.837ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.202ms
-		ImportSchedulerStart: 76.116ms
-	PostProcessAllAssets: 33.871ms
-		MonoPostProcessAllAssets: 33.776ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.676ms
-			SyncVS.PostprocessSyncProject 4.765ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.773ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.912ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 1.028ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.671ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.410ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.348ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.250ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.228ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.218ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.161ms
-	UnloadStreamsBegin: 4.907ms
-	PersistCurrentRevisions: 0.159ms
-	GenerateScriptTypeHashes: 1.901ms
-	GenerateScriptTypeSerializationHashes: 3.247ms
-	Untracked: 1287.194ms
+	InvokePackagesCallback: 30.744ms
+	ApplyChangesToAssetFolders: 0.589ms
+	Scan: 225.807ms
+	Collect global state as custom dependencies: 3.213ms
+	CategorizeScriptCompilationAssets: 56.682ms
+	ProcessAssetsWithTransientArtifactChanges: 83.431ms
+	CategorizeAssets: 77.733ms
+	CompileScripts: 758.375ms
+	ImportOutOfDateAssets: 3186.541ms (3099.716ms without children)
+		UnloadImportedAssets: 0.828ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.115ms
+		ImportSchedulerStart: 84.835ms
+	PostProcessAllAssets: 33.607ms
+		MonoPostProcessAllAssets: 33.495ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.068ms
+			SyncVS.PostprocessSyncProject 4.147ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.990ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.914ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.909ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.876ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.375ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.357ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.279ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.234ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.191ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.164ms
+	UnloadStreamsBegin: 3.187ms
+	PersistCurrentRevisions: 0.154ms
+	GenerateScriptTypeHashes: 6.091ms
+	GenerateScriptTypeSerializationHashes: 15.605ms
+	Untracked: 1267.659ms
 
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Scanning for USB devices : 9.645ms
+Scanning for USB devices : 9.621ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-PitFighter
 Unloading 35 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/GameScene.unity'
-	Deserialize:            521.604 ms
-	Integration:            367.487 ms
-	Integration of assets:  1.994 ms
-	Thread Wait Time:       -0.079 ms
-	Total Operation Time:   891.007 ms
-Unloading 7176 unused Assets / (7.9 MB). Loaded Objects now: 8481.
-Memory consumption went from 503.1 MB to 495.3 MB.
-Total: 16.188100 ms (FindLiveObjects: 0.865600 ms CreateObjectMapping: 3.008100 ms MarkObjects: 7.888000 ms  DeleteObjects: 4.424100 ms)
+	Deserialize:            496.890 ms
+	Integration:            363.403 ms
+	Integration of assets:  2.038 ms
+	Thread Wait Time:       -0.068 ms
+	Total Operation Time:   862.263 ms
+Unloading 7176 unused Assets / (7.7 MB). Loaded Objects now: 8511.
+Memory consumption went from 511.6 MB to 503.9 MB.
+Total: 16.208400 ms (FindLiveObjects: 0.882900 ms CreateObjectMapping: 2.810700 ms MarkObjects: 7.543300 ms  DeleteObjects: 4.968400 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 Worker ready: AssetImportWorkerHW0 0
@@ -378,52 +379,41 @@ Worker ready: AssetImportWorkerHW0 0
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 11.336 seconds
-	Project init time: 				9.131 seconds
+[Project] Loading completed in 11.006 seconds
+	Project init time: 				8.790 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.375 seconds
-		Asset Database init time: 		0.265 seconds
+		Package Manager init time: 		0.370 seconds
+		Asset Database init time: 		0.275 seconds
 		Global illumination init time: 	0.002 seconds
-		Assemblies load time: 			0.916 seconds
-		Unity extensions init time: 	0.050 seconds
-		Asset Database refresh time: 	6.035 seconds
-	Scene opening time: 			2.054 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797951408860,"processId":16152,"projectLoad":11.3364158,"projectInit":9.1305948,"templateInit":0.0,"packageManagerInit":0.3749795,"assetDatabaseInit":0.2653497,"globalIlluminationInit":0.0024723,"assembliesLoad":0.9156085,"unityExtensionsInit":0.049591,"assetDatabaseRefresh":6.0348322,"sceneOpening":2.053969}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797951408860,"processId":16152,"editorVersion":"6000.5.3f1 (c2eb47b3a2a9)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
-Asset Pipeline Refresh (id=638c346d79dc1da4b9811d414fa28bd1): Total: 0.127 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "3r5Xqz8H"... (expires: 2026-12-22T16:56:50Z)
-Created GICache directory at C:/Users/lewis_yot2/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.017s, timestamps: [12.635 - 12.652]
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "3r5Xqz8H"... (expires: 2026-12-22T16:56:51Z)
-UPID Received '669ccd15-0f46-462c-8eb4-f2749eefe148'.
-Asset Pipeline Refresh (id=2cf1e2610f809b64ebd385211d30666a): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+		Assemblies load time: 			0.941 seconds
+		Unity extensions init time: 	0.040 seconds
+		Asset Database refresh time: 	5.733 seconds
+	Scene opening time: 			2.056 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797958541052,"processId":38388,"projectLoad":11.0059374,"projectInit":8.7896028,"templateInit":0.0,"packageManagerInit":0.3701623,"assetDatabaseInit":0.2751682,"globalIlluminationInit":0.0024811,"assembliesLoad":0.9413932,"unityExtensionsInit":0.0396502,"assetDatabaseRefresh":5.732925,"sceneOpening":2.0561666}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797958541052,"processId":38388,"editorVersion":"6000.5.3f1 (c2eb47b3a2a9)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=30444cae6e9683849979bbeb2ab505ca): Total: 0.129 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=e4bc722ed7b0ab942a79eb85aacbb7d6): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Created GICache directory at C:/Users/lewis_yot2/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.018s, timestamps: [12.295 - 12.313]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "LCOMoodP"... (expires: 2026-12-22T18:55:43Z)
+UPID Received '669ccd15-0f46-462c-8eb4-f2749eefe148'.
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=546139ae55c69a94298ca71a319ef188): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=6dffc934990e5894bb00433b89d06253): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=be955d1e93b5f294a9abc544b2f915aa): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=27ff9722670deb0438354a7d6bd08538): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Starting new worker id: 1 with log in D:/Downloads/Unity Games/FightPit/FightPit/PitFighter/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: 18faa4879e8252f42a2648b3f8d42c8b - Path: Assets/Scripts/EnemyMelee.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a60e027dfbc22a7e411b97683fde1a49') in 0.081989 seconds
-Starting new worker id: 2 with log in D:/Downloads/Unity Games/FightPit/FightPit/PitFighter/Logs/AssetImportWorkerHW2.log
-[Worker0] Imported GUID: 78b1febb26d3978409025f4e093fa49b - Path: Assets/Scripts/Player.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4487df4daf8437f90bfec190895569bb') in 0.0193598 seconds
-[Worker0] Imported GUID: 9a2ec9790e72afb4eaf98e10e2e0cf82 - Path: Assets/Settings/Build Profiles/Windows.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '75763601f10e5f1b88062a912d19e6e8') in 0.0385169 seconds
-[Worker0] Imported GUID: f5ced57c5b9da6d40a17748991d67177 - Path: Assets/Scripts/MusicManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '982c7e77d156db84ee0bca715540e2fd') in 0.0169165 seconds
-[Worker0] Imported GUID: ec427afc749b8be4c8e9e68c496ff6e4 - Path: Assets/Scripts/PlayerAttack.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fc150714f15278d01bf096c2964c3516') in 0.0131904 seconds
-[Worker0] Imported GUID: 14a8e0aa706eff340ab393ba677223ca - Path: Assets/Scripts/EnemyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '052bd53a29000f8e65d7b3e129ae43b2') in 0.0151216 seconds
-[Worker0] Imported GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3a2a8c1bbe61ba41112d08bb81e696c7') in 0.0319985 seconds
-[Worker0] Imported GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/GameScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0a60b1513527fd1c601e567e0fa8feb8') in 0.0199035 seconds
-[Worker0] Imported GUID: 681886c5eb7344803b6206f758bf0b1c - Path: Assets/Settings/UniversalRP.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2de236bdfcef112f0eb8ce825b56af10') in 0.0420965 seconds
-[Worker0] Imported GUID: 923be9441bd3b8d46b4290f87887bc1b - Path: Assets/Scripts/PotionPickup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cadd04f22dab06d8345563d4a3d7ceda') in 0.0159933 seconds
-[Worker0] Imported GUID: 3c5ab03b11a9404418ae3ef2fb78eb02 - Path: Assets/Scripts/MovingPlatform.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fd6b833edbf4bd58e8759c8002235c46') in 0.0147656 seconds
-[Worker0] Imported GUID: bf6e83da988b2c549a11e438cdc86550 - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '42cbff9fcd6f8363e9f1fb46bddfd90c') in 0.0134425 seconds
-[Worker0] Imported GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c0f8c8d5f53a103134c0b366ea04a133') in 0.0164419 seconds
-[Worker0] Imported GUID: d5aece94f1e9f984096ba71569b108c7 - Path: Assets/Scripts/PotionSpawner.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9b20c55a140186de257b88ea59095545') in 0.0140553 seconds
+[Worker0] Imported GUID: d5aece94f1e9f984096ba71569b108c7 - Path: Assets/Scripts/PotionSpawner.cs - Importer: PreviewImporter -> (ImportResultId: '0d3c822dafd59df00ce3aa72232b043d') in 0.0194908 seconds
+[Licensing::Client] Successfully resolved entitlement details
 Worker ready: AssetImportWorkerHW1 1
-Worker ready: AssetImportWorkerHW2 2
-Asset Pipeline Refresh (id=5ecb5d30286f8f347b77ad892ddb0a04): Total: 0.183 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=bb581baca3e1cfa4d9335ffcb2d9a9f0): Total: 0.009 seconds - Initiated by RefreshV2(ForceSynchronousImport)
-MonoPathRemapper: Attempts to remap: 71611; Successful remaps: 23264
+Asset Pipeline Refresh (id=4b15afe2254741340a83da0d765ae1c3): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=b9c35ae4d183a3e4bb08d7af18b2ab06): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 57827; Successful remaps: 22874
 Serialized file version minimum: 23, current 23
 [LAYOUT] About to save layout D:\Downloads\Unity Games\FightPit\FightPit\PitFighter\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/lewis_yot2/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
@@ -437,16 +427,12 @@ Input System module state changed to: Shutdown.
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000008FF8, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000001004, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000003CB0, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000001004, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000008FF8, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000003CB0, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 4644
+debugger-agent: Unable to listen on 4600
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797951429652,"processId":16152,"allocatedMemory":55646031,"memoryLabels":[{"Default":210623},{"Permanent":15516},{"NewDelete":65233},{"Thread":4205432},{"Manager":821096},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":866451},{"Material":24},{"GfxDevice":61400},{"GfxThread":768},{"Animation":10680},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":192344},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1582812},{"BaseObject":1675721},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":24788},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9997},{"StaticString":3808},{"Utility":2673922},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14973},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7096},{"WebRequest":13111},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33053808},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":920},{"Hierarchy":1176},{"UIElements":370312},{"CoreStats":13688},{"Identifiers":6768},{"Gui":173},{"EditorUtility":201786},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8986415},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35429},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":225},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3486},{"Windowing":456},{"Licensing":1456},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797958970185,"processId":38388,"allocatedMemory":55695449,"memoryLabels":[{"Default":216263},{"Permanent":15516},{"NewDelete":66153},{"Thread":4205432},{"Manager":821576},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":866515},{"Material":24},{"GfxDevice":61400},{"GfxThread":768},{"Animation":10680},{"Audio":1544},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":210568},{"Input":45280},{"JobScheduler":256},{"TextLib":23254},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1574468},{"BaseObject":1675721},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":45579},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":9998},{"StaticString":3808},{"Utility":2673980},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14973},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7096},{"WebRequest":10795},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33057312},{"Camera":17},{"Secure":265},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":920},{"Hierarchy":1176},{"UIElements":364328},{"CoreStats":13688},{"Identifiers":6768},{"Gui":227},{"EditorUtility":218112},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8986415},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35429},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":225},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3486},{"Windowing":456},{"Licensing":1456},{"AssetReference":32},{"IPCStream":32}]}

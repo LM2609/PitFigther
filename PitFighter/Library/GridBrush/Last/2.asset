@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Default Brush
   m_EditorClassIdentifier: Unity.2D.Tilemap.Editor::UnityEditor.Tilemaps.GridBrush
   m_Cells:
-  - m_Tile: {fileID: 11400000, guid: 0ec993f4e6235714ba2934ee113fc878, type: 2}
+  - m_Tile: {fileID: 11400000, guid: 57b717814f7e5604893f561ff768802e, type: 2}
     m_Matrix:
       e00: 1
       e01: 0
@@ -32,7 +32,7 @@ MonoBehaviour:
       e32: 0
       e33: 1
     m_Color: {r: 1, g: 1, b: 1, a: 1}
-  - m_Tile: {fileID: 11400000, guid: 356a71f4a27ff5742b0b924712f4ef95, type: 2}
+  - m_Tile: {fileID: 11400000, guid: 63bc26a2305a58049ac94a76dd51c442, type: 2}
     m_Matrix:
       e00: 1
       e01: 0
@@ -51,7 +51,7 @@ MonoBehaviour:
       e32: 0
       e33: 1
     m_Color: {r: 1, g: 1, b: 1, a: 1}
-  - m_Tile: {fileID: 11400000, guid: ffaf271fa16590c4aafe01ca84aea3c8, type: 2}
+  - m_Tile: {fileID: 11400000, guid: 3f0abaa03604ddf419584bf9418da16f, type: 2}
     m_Matrix:
       e00: 1
       e01: 0
@@ -70,7 +70,7 @@ MonoBehaviour:
       e32: 0
       e33: 1
     m_Color: {r: 1, g: 1, b: 1, a: 1}
-  - m_Tile: {fileID: 11400000, guid: 14fe61b93b742c844b43da75d8632fe2, type: 2}
+  - m_Tile: {fileID: 11400000, guid: b3328dbe832a91a4ba16a723996ad9e2, type: 2}
     m_Matrix:
       e00: 1
       e01: 0
@@ -90,8 +90,8 @@ MonoBehaviour:
       e33: 1
     m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_TileChangeDataList: []
-  m_Size: {x: 4, y: 1, z: 1}
-  m_Pivot: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2, y: 2, z: 1}
+  m_Pivot: {x: 1, y: 0, z: 0}
   m_CanChangeZPosition: 0
   m_FloodFillContiguousOnly: 1
   m_LastPickedLayout: 0
