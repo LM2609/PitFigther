@@ -9,18 +9,15 @@ public class MusicManager : MonoBehaviour
 
     void Start()
     {
+        //sets the default music
         musicSource = GetComponent<AudioSource>();
         musicSource.clip = battleMusic;
         musicSource.Play();
     }
 
-    void Update()
-    {
-        
-    }
-
     public void PlayVictory()
     {
+        //sets the music after defeating the boss
         musicSource.loop = false;
         musicSource.clip = victoryMusic;
         musicSource.Play();
