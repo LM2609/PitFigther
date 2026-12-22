@@ -19,9 +19,9 @@ MonoBehaviour:
     width: 1920
     height: 997
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Project
   m_RootView: {fileID: 6}
-  m_MinSize: {x: 875, y: 338}
+  m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
   m_Maximized: 1
 --- !u!114 &2
@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 332
     height: 941
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 16}
   m_Panes:
   - {fileID: 16}
@@ -96,8 +96,8 @@ MonoBehaviour:
     y: 0
     width: 256
     height: 653
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
@@ -113,7 +113,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: AnimationWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -122,15 +122,15 @@ MonoBehaviour:
     y: 653
     width: 1588
     height: 288
-  m_MinSize: {x: 51, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 12}
+  m_MinSize: {x: 231, y: 276}
+  m_MaxSize: {x: 10001, y: 10026}
+  m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
   - {fileID: 12}
   - {fileID: 20}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 2
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -264,7 +264,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: SceneView
+  m_Name: GameView
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -275,12 +275,12 @@ MonoBehaviour:
     height: 653
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
-  m_ActualView: {fileID: 18}
+  m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 18}
   - {fileID: 19}
-  m_Selected: 0
-  m_LastSelected: 1
+  m_Selected: 1
+  m_LastSelected: 0
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -324,7 +324,7 @@ MonoBehaviour:
   m_LockTracker:
     m_IsLocked: 0
   m_LastSelectedObjectID:
-    m_rawData: 568105584918845434
+    m_rawData: 0
 --- !u!114 &13
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -726,7 +726,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Sprites/Enemy/Werewolf
+    - Assets/SFX
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -736,24 +736,24 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Sprites/Enemy/Werewolf
+  - Assets/SFX
   m_LastFoldersGridSize: -1
   m_LastProjectPath: D:\Downloads\Unity Games\FightPit\FightPit\PitFighter
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
+    scrollPos: {x: 0, y: 14}
     m_SelectedIDs:
-    - m_rawData: 568105584918849824
+    - m_rawData: 568105584918865052
     m_LastClickedID:
-      m_rawData: 568105584918849824
+      m_rawData: 568105584918865052
     m_ExpandedIDs:
-    - m_rawData: 568105589213755510
+    - m_rawData: 568105589213755182
     - m_rawData: 0
-    - m_rawData: 568105584918849102
-    - m_rawData: 568105584918849414
-    - m_rawData: 568105584918849812
+    - m_rawData: 568105584918849134
+    - m_rawData: 568105584918849434
+    - m_rawData: 568105584918849438
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -787,7 +787,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918849102
+    - m_rawData: 568105584918849134
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -816,15 +816,17 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_rawData: 568105584918845434
+    - m_rawData: 568105584918845436
     m_LastClickedEntityId:
-      m_rawData: 568105584918845434
-    m_HadKeyboardFocusLastEvent: 1
+      m_rawData: 568105584918845436
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_rawData: 568105584918858114
     - m_rawData: 568105584918848588
     - m_rawData: 568105584918849466
     - m_rawData: 568105584918849848
+    - m_rawData: 568105584918850746
+    - m_rawData: 568105584918858960
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -952,16 +954,21 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_rawData: 568105584918845434
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_rawData: 568105584918845434
+        m_rawData: 0
       m_ExpandedIDs:
+      - m_rawData: 568105589213608508
+      - m_rawData: 568105589213608592
+      - m_rawData: 568105589213621866
+      - m_rawData: 568105589213751848
       - m_rawData: 568105589213756046
+      - m_rawData: 568105584918845406
+      - m_rawData: 568105584918845436
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 
-        m_OriginalName: 
+        m_Name: BossBar
+        m_OriginalName: BossBar
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -969,10 +976,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_rawData: 0
+          m_rawData: 568105589213608592
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 11
+        m_OriginalEventType: 0
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 4}
@@ -1486,9 +1493,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 0.07103981, y: 0.21164885, z: -1.9831963}
+    m_Target: {x: 5.0261693, y: -1.5539905, z: 0.021583904}
     speed: 2
-    m_Value: {x: -0.06570274, y: 0.21307325, z: -1.9803427}
+    m_Value: {x: 5.0261693, y: -1.5539905, z: 0.021583904}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1539,9 +1546,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 6.6265798
+    m_Target: 5.173933
     speed: 2
-    m_Value: 6.3412247
+    m_Value: 5.173933
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1561,7 +1568,7 @@ MonoBehaviour:
     m_FarClip: 10000
     m_DynamicClip: 1
     m_OcclusionCulling: 0
-  m_LastSceneViewRotation: {x: -0.161549, y: 0.024271363, z: -0.0039745034, w: -0.9865584}
+  m_LastSceneViewRotation: {x: -0.08717229, y: 0.89959055, z: -0.21045254, w: -0.3726226}
   m_LastSceneViewOrtho: 0
   m_Viewpoint:
     m_SceneView: {fileID: 18}
@@ -1650,7 +1657,7 @@ MonoBehaviour:
     m_HSlider: 0
     m_VSlider: 0
     m_IgnoreScrollWheelUntilClicked: 0
-    m_EnableMouseInput: 0
+    m_EnableMouseInput: 1
     m_EnableSliderZoomHorizontal: 0
     m_EnableSliderZoomVertical: 0
     m_UniformScale: 1
@@ -1661,18 +1668,18 @@ MonoBehaviour:
       y: 21
       width: 1330
       height: 606
-    m_Scale: {x: 1.2667699, y: 1.2667699}
-    m_Translation: {x: 660.9984, y: 252.31377}
+    m_Scale: {x: 1, y: 1}
+    m_Translation: {x: 665, y: 303}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -521.79834
-      y: -199.17885
-      width: 1049.9144
-      height: 478.38208
+      x: -665
+      y: -303
+      width: 1330
+      height: 606
     m_MinimalGUI: 1
   m_defaultScale: 1
   m_LastWindowPixelSize: {x: 1330, y: 627}

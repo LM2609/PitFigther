@@ -1,56 +1,48 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class EnemyHealth : MonoBehaviour
 {
-    public int health = 3;
+    [SerializeField] private MusicManager musicManager;
+    [SerializeField] private Image healthFill;
+    public int maxHealth = 20;
+    public int health = 20;
 
-    private bool dead = false;
-    private bool takingDamage = false;
+    public bool dead {get; private set;}
+    public bool takingDamage {get; private set;}
+
+    private EnemyMelee melee;
     private Animator animator;
     SpriteRenderer spriteRenderer;
 
     void Awake()
     {
+        melee = GetComponent<EnemyMelee>();
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
     }
 
-    private void Update()
-    {
-        SetAnimation();
-    }
-
-    private void SetAnimation()
+    public void TakeDamage(int amount)
     {
         if (dead)
         {
-            animator.Play("Enemy_Dead");
+            return;
         }
-        else if (takingDamage)
-        {
-            animator.Play("Enemy_Hurt");
-        }
-        else
-        {
-            animator.Play("Enemy_Idle");
-        }
-    }
 
-    public void TakeDamage(int amount)
-    {
-        if (dead) return;
         health -= amount;
+        healthFill.fillAmount = (float)health / maxHealth;
 
-        if (health <= 0)
+        if (health <= 0 && !dead)
         {
             dead = true;
+            musicManager.PlayVictory();
         }
 
         StartCoroutine(Flash());
     }
 
-    IEnumerator Flash()
+    private IEnumerator Flash()
     {
         spriteRenderer.color = Color.red;
         takingDamage = true;

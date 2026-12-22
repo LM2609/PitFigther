@@ -504,9 +504,13 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
 "Assets/Scripts/EnemyHealth.cs"
+"Assets/Scripts/EnemyMelee.cs"
 "Assets/Scripts/MovingPlatform.cs"
+"Assets/Scripts/MusicManager.cs"
 "Assets/Scripts/Player.cs"
 "Assets/Scripts/PlayerAttack.cs"
+"Assets/Scripts/PotionPickup.cs"
+"Assets/Scripts/PotionSpawner.cs"
 -langversion:9.0
 /deterministic
 /optimize+

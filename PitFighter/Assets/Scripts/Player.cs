@@ -2,13 +2,20 @@ using System.Collections;
 using System.Diagnostics.Metrics;
 using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 [RequireComponent(typeof(Rigidbody2D))]
-public class NewMonoBehaviourScript : MonoBehaviour
+public class Player : MonoBehaviour
 {
-    public int health = 100;
+    [SerializeField] private Image healthFill;
+    [SerializeField] private AudioClip pickUpSound;
+    private AudioSource potionSource;
+
+    public int maxhealth = 5;
+    public int health = 5;
     public float moveSpeed = 5f;
     public float jumpForce = 10f;
     public float dashSpeed = 20f;
@@ -22,6 +29,9 @@ public class NewMonoBehaviourScript : MonoBehaviour
     public float wallCheckDistance = 0.15f;
     public Vector2 wallJumpForce = new Vector2(10f, 14f);
     public float wallJumpDuration = 0.2f;
+
+    public bool dead {get;private set;}
+    public bool takingDamage {get;private set;}
 
     private float moveInput;
     private Rigidbody2D rb;
@@ -40,6 +50,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     void Start()
     {
+        potionSource = GetComponent<AudioSource>();
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         extraJumps = extraJumpsValue;
@@ -51,9 +62,10 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     void Update()
     {
-        if (health <= 0)
+        if (dead)
         {
-            Die();
+            animator.Play("Player_Death");
+            return;
         }
 
         if (IsGrounded())
@@ -78,6 +90,11 @@ public class NewMonoBehaviourScript : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (dead)
+        {
+            return;
+        }
+
         Move();
         wallSlide();
     }
@@ -175,7 +192,11 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private void SetAnimation()
     {
         spriteRenderer.flipX = false;
-        if (IsGrounded() && !isDashing && !playerAttack.IsAttacking)
+        if (takingDamage)
+        {
+            animator.Play("Player_Hit");
+        }
+        else if (IsGrounded() && !isDashing && !playerAttack.IsAttacking)
         {
             if (rb.linearVelocityX == 0)
             {
@@ -229,11 +250,6 @@ public class NewMonoBehaviourScript : MonoBehaviour
         spriteRenderer.color = Color.white;
     }
 
-    private void Die()
-    {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("GameScene");
-    }
-
     private bool isTouchingWall()
     {
         Vector2 checkPos = (Vector2)transform.position + Vector2.right * facingDiretion * wallCheckDistance;
@@ -259,5 +275,63 @@ public class NewMonoBehaviourScript : MonoBehaviour
         yield return new WaitForSeconds(wallJumpDuration);
 
         isWallJumping = false;
+    }
+
+    public void TakeDamage(int amount)
+    {
+        if (dead)
+        {
+            return;
+        }
+
+        health -= amount;
+        healthFill.fillAmount = (float)health / maxhealth;
+
+        if (health <= 0)
+        {
+            dead = true;
+        }
+
+        StartCoroutine(DamageFlash());
+    }
+
+    private IEnumerator DamageFlash()
+    {
+        spriteRenderer.color = Color.red;
+        takingDamage = true;
+        yield return new WaitForSeconds(0.1f);
+        takingDamage = false;
+        spriteRenderer.color = Color.white;
+    }
+
+    public void HealDamage(int amount)
+    {
+        PlayPickUpSound();
+
+        if (dead)
+        {
+            return;
+        }
+        if (health >= maxhealth)
+        {
+            return;
+        }
+
+        health += amount;
+        healthFill.fillAmount = (float)health / maxhealth;
+
+        StartCoroutine(HealFlash());
+    }
+
+    private IEnumerator HealFlash()
+    {
+        spriteRenderer.color = Color.green;
+        yield return new WaitForSeconds(0.1f);
+        spriteRenderer.color = Color.white;
+    }
+
+    public void PlayPickUpSound()
+    {
+        potionSource.PlayOneShot(pickUpSound);
     }
 }
